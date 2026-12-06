@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 68 open roles · 13 posted in the last 48 hours
+### 68 open roles · 12 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 06, 2026, 01:01 UTC
+Last update: December 06, 2026, 08:53 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -31,7 +31,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Invesco](https://findyourrolefirst.click/companies/invesco) | Early Career Analyst - Real Estate \(Data Science\) | Dallas, Texas | 25h | [Apply](https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1) |
+| [Invesco](https://findyourrolefirst.click/companies/invesco) | Early Career Analyst - Real Estate \(Data Science\) | Dallas, Texas | 32h | [Apply](https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1) |
 | [Pacelabs](https://findyourrolefirst.click/companies/pacelabs) | Entry Level Chemical Regulatory Analyst | Cleveland, OH | 2d | [Apply](https://pacelabs.wd108.myworkdayjobs.com/careers/job/Cleveland-OH/Entry-Level-Chemical-Regulatory-Analyst--Hybrid-_JR263440) |
 | [Woven Care](https://findyourrolefirst.click/companies/woven-care) | Board Certified Behavior Analyst \(BCBA\) - New Grad | Pueblo, Colorado, United States | 5d | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5496832008) |
 | [Woven Care](https://findyourrolefirst.click/companies/woven-care) | Board Certified Behavior Analyst \(BCBA\) - Early Career | Pueblo, Colorado, United States | 5d | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5496828008) |
@@ -46,15 +46,15 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Storable](https://findyourrolefirst.click/companies/storable) | Sales Development Representative | United States | 24h | [Apply](https://www.storable.com/about-us/culture/careers/?gh_jid=6280773004) |
-| [Publicis Groupe](https://findyourrolefirst.click/companies/publicis-groupe) | Sales Development Representative | Chicago, Illinois; New York, New York; Boston, Massachusetts | 25h | [Apply](https://careers.publicisgroupe.com/jobs/184676?lang=en-us) |
-| Sourcegraph | Sales Development Representative - Austin, TX \[IC1\] | Austin, TX | 25h | [Apply](https://job-boards.greenhouse.io/sourcegraph91/jobs/6279022004) |
-| [Suvoda](https://findyourrolefirst.click/companies/suvoda) | Sales Development Representative | Portland, Oregon | 27h | [Apply](https://www.suvoda.com/careers/job-openings?gh_jid=8973244002) |
-| [Asset Living](https://findyourrolefirst.click/companies/asset-living) | Marketing Associate | Los Angeles, CA; Remote | 29h | [Apply](https://job-boards.greenhouse.io/assetliving/jobs/6281130004) |
-| [Townsquare Interactive](https://findyourrolefirst.click/companies/townsquare-interactive) | Sales Development Representative | Charlotte, NC | 29h | [Apply](https://careers.townsquareinteractive.com/jobs/?gh_jid=8447779) |
-| [Revivn](https://findyourrolefirst.click/companies/revivn) | Associate Account Executive | Brooklyn, NY | 31h | [Apply](https://job-boards.greenhouse.io/revivn/jobs/5300572007) |
-| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Atlanta, Georgia, United States | 34h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8972146002) |
-| [Reducto](https://findyourrolefirst.click/companies/reducto) | Business Operations Associate | San Francisco Office | 46h | [Apply](https://jobs.ashbyhq.com/reducto/1d55adbf-5551-4f28-886a-1ae085286f11/application) |
+| [Storable](https://findyourrolefirst.click/companies/storable) | Sales Development Representative | United States | 32h | [Apply](https://www.storable.com/about-us/culture/careers/?gh_jid=6280773004) |
+| [Publicis Groupe](https://findyourrolefirst.click/companies/publicis-groupe) | Sales Development Representative | Chicago, Illinois; New York, New York; Boston, Massachusetts | 33h | [Apply](https://careers.publicisgroupe.com/jobs/184676?lang=en-us) |
+| Sourcegraph | Sales Development Representative - Austin, TX \[IC1\] | Austin, TX | 33h | [Apply](https://job-boards.greenhouse.io/sourcegraph91/jobs/6279022004) |
+| [Suvoda](https://findyourrolefirst.click/companies/suvoda) | Sales Development Representative | Portland, Oregon | 34h | [Apply](https://www.suvoda.com/careers/job-openings?gh_jid=8973244002) |
+| [Asset Living](https://findyourrolefirst.click/companies/asset-living) | Marketing Associate | Los Angeles, CA; Remote | 37h | [Apply](https://job-boards.greenhouse.io/assetliving/jobs/6281130004) |
+| [Townsquare Interactive](https://findyourrolefirst.click/companies/townsquare-interactive) | Sales Development Representative | Charlotte, NC | 37h | [Apply](https://careers.townsquareinteractive.com/jobs/?gh_jid=8447779) |
+| [Revivn](https://findyourrolefirst.click/companies/revivn) | Associate Account Executive | Brooklyn, NY | 39h | [Apply](https://job-boards.greenhouse.io/revivn/jobs/5300572007) |
+| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Atlanta, Georgia, United States | 42h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8972146002) |
+| [Reducto](https://findyourrolefirst.click/companies/reducto) | Business Operations Associate | San Francisco Office | 2d | [Apply](https://jobs.ashbyhq.com/reducto/1d55adbf-5551-4f28-886a-1ae085286f11/application) |
 | [Andersen](https://findyourrolefirst.click/companies/andersen) | Direct Marketing Associate - SW Florida | Fort Myers, FL | 2d | [Apply](https://andersen.wd12.myworkdayjobs.com/andersen_external_career_site/job/Fort-Myers-FL/Direct-Marketing-Associate---SW-Florida_R-9436) |
 | [Duet](https://findyourrolefirst.click/companies/duet) | Customer Strategy & Operations Associate | New York City | 2d | [Apply](https://jobs.ashbyhq.com/duet/42c869dd-4ece-41ae-aa3a-7b6708e0f70f/application) |
 | [NetBox Labs](https://findyourrolefirst.click/companies/netbox-labs) | Sales Development Representative | US, MST Remote | 2d | [Apply](https://jobs.ashbyhq.com/netboxlabs/4592da34-56a9-404c-9543-e26f74b97bcb/application) |
@@ -77,7 +77,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New-Grad | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/Clera/887bec88-186f-49dd-9653-eee433dbc7c5/application) |
 | [Guidde](https://findyourrolefirst.click/companies/guidde) | Sales Development Representative | New York, NY, US | 3d | [Apply](https://job-boards.eu.greenhouse.io/guidde/jobs/5057413101) |
 | [Thunes](https://findyourrolefirst.click/companies/thunes) | Sales Development Representative | Atlanta, Georgia, United States; Miami, Florida, United Stat | 3d | [Apply](https://www.thunes.com/jobs/8218310003?gh_jid=8218310003) |
-| Zoomlogi | Sales Development Representative | San Francisco HQ | 3d | [Apply](https://jobs.ashbyhq.com/zoomlogi/82ea50ae-efb0-4910-943c-81cf27b3de0a/application) |
+| Zoomlogi | Sales Development Representative | San Francisco HQ | 4d | [Apply](https://jobs.ashbyhq.com/zoomlogi/82ea50ae-efb0-4910-943c-81cf27b3de0a/application) |
 | [Modmed](https://findyourrolefirst.click/companies/modmed) | Associate Account Executive | Remote - USA | 4d | [Apply](https://modmed.wd501.myworkdayjobs.com/modmed12/job/Remote---USA/Job-Posting-Title-Associate-Account-Executive_R5420) |
 | [Avetta, LLC](https://findyourrolefirst.click/companies/avetta-llc) | Sales Development Representative | Dallas, Texas, United States | 4d | [Apply](https://www.avetta.com/careers/job?gh_jid=8221773003) |
 | [Lightcast](https://findyourrolefirst.click/companies/lightcast) | Associate Account Executive - 1099 | Moscow, ID | 4d | [Apply](https://jobs.lever.co/economicmodeling/98ae412f-d8be-4653-ab35-9650f81eba57/apply) |
@@ -88,7 +88,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Camber](https://findyourrolefirst.click/companies/camber) | Enterprise Sales Development Representative | New York, NY | 4d | [Apply](https://jobs.ashbyhq.com/camber/e1984dcf-3f07-41ee-bd2e-ba8db22f7312/application) |
 | [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Sales & Marketing Associate | Silver Spring, MD, 20910 | 4d | [Apply](https://www.bozzuto.com/careers/job-search/5497633008/?gh_jid=5497633008) |
 | [Inspira Education](https://findyourrolefirst.click/companies/inspira-education) | Strategy & Operations Associate - Talent | New York City, New York | 4d | [Apply](https://job-boards.greenhouse.io/inspiraeducation/jobs/5497261008) |
-| [Atlassian](https://findyourrolefirst.click/companies/atlassian) | Sales Development Representative, Public Sector | Austin - United States - Austin, Texas 78702 United States \ | 4d | [Apply](https://www.atlassian.com/company/careers/details/25673) |
+| [Atlassian](https://findyourrolefirst.click/companies/atlassian) | Sales Development Representative, Public Sector | Austin - United States - Austin, Texas 78702 United States \ | 5d | [Apply](https://www.atlassian.com/company/careers/details/25673) |
 | [Hamiltonlane](https://findyourrolefirst.click/companies/hamiltonlane) | Paralegal, Early-Career Track | Conshohocken, PA, USA | 5d | [Apply](https://hamiltonlane.wd108.myworkdayjobs.com/Search/job/Conshohocken-PA-USA/Paralegal--Early-Career-Track_R003154) |
 | [David AI](https://findyourrolefirst.click/companies/david-ai) | Business Operations Associate | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/david-ai/8d7e4557-de10-4da4-af25-11b65f09a046/application) |
 | [Skilled Wound Care](https://findyourrolefirst.click/companies/skilled-wound-care) | Entry Level Medical Sales Representative | Miami, FL | 5d | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8220062003) |
@@ -98,19 +98,19 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Snowflake](https://findyourrolefirst.click/companies/snowflake) | Sales Development Representative Intern \(Summer 2027, Denver\) 🛂 | US-CO-Denver | 5d | [Apply](https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751/application) |
 | Ceros | Sales Development Representative | Remote US | 5d | [Apply](https://www.ceros.com/jobs?gh_jid=8430644) |
 | [Traba](https://findyourrolefirst.click/companies/traba) | Sales Development Representative - Summer 2027 Graduates | New York City, NY | 5d | [Apply](https://jobs.ashbyhq.com/traba/6d930ec7-915c-4ee3-8be8-9489ec85b904/application) |
-| [SpaceX](https://findyourrolefirst.click/companies/spacex) | Sales Development Representative - San Francisco | San Francisco, CA | 5d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946452002?gh_jid=8946452002) |
+| [SpaceX](https://findyourrolefirst.click/companies/spacex) | Sales Development Representative - San Francisco | San Francisco, CA | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946452002?gh_jid=8946452002) |
 
 ## Software engineering
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Affirm](https://findyourrolefirst.click/companies/affirm) | Software Engineer I, Backend 🛂 | Remote US | 29h | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| [ClearEdge](https://findyourrolefirst.click/companies/clearedge) | Software Engineer I | Annapolis Junction, MD | 29h | [Apply](https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c/apply) |
-| [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Ads | San Francisco, CA | 30h | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
+| [Affirm](https://findyourrolefirst.click/companies/affirm) | Software Engineer I, Backend 🛂 | Remote US | 37h | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| [ClearEdge](https://findyourrolefirst.click/companies/clearedge) | Software Engineer I | Annapolis Junction, MD | 37h | [Apply](https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c/apply) |
+| [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Ads | San Francisco, CA | 38h | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
 | [Northwesternmutual](https://findyourrolefirst.click/companies/northwesternmutual) | Associate Software Engineer | Milwaukee, WI Corporate | 2d | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Associate-Software-Engineer_JR-46340) |
 | [Relativity Space](https://findyourrolefirst.click/companies/relativity-space) | Software Engineer I | Long Beach, California, United States | 2d | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) |
 | [Gelber Group](https://findyourrolefirst.click/companies/gelber-group) | Associate Software Engineer / Software Engineer - Trading Applications Team | Chicago, IL | 3d | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006) |
-| [Affirm](https://findyourrolefirst.click/companies/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) 🛂 | Remote US | 3d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
+| [Affirm](https://findyourrolefirst.click/companies/affirm) | Software Engineer I, Fullstack \(Disputes Platform\) 🛂 | Remote US | 4d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | [Verkada](https://findyourrolefirst.click/companies/verkada) | Embedded Software Engineer - University Graduate 2027 🛂 | San Mateo, CA United States | 4d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
 | [Sparksoft Corporation](https://findyourrolefirst.click/companies/sparksoft-corporation) | Junior Software Engineer 🛂 | Columbia, Maryland - Hybrid | 4d | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Business Developer \(Sales\) - Early Career - 2027, Amazon Shipping 🛂 | Bellevue, Washington, USA | 6d | [Apply](https://account.amazon.jobs/jobs/10616956/apply) |
