@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 80 open roles · 37 posted in the last 48 hours
+### 83 open roles · 36 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 11, 2026, 03:32 UTC
+Last update: December 11, 2026, 20:56 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -15,27 +15,30 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 ## Jump to
 
-- [Product management](#product-management) (2)
+- [Product management](#product-management) (5)
 - [Data, analytics and AI](#data-analytics-and-ai) (7)
 - [Design](#design) (0)
-- [Business, marketing and operations](#business-marketing-and-operations) (58)
-- [Software engineering](#software-engineering) (13)
+- [Business, marketing and operations](#business-marketing-and-operations) (60)
+- [Software engineering](#software-engineering) (11)
 
 ## Product management
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Bevi](https://findyourrolefirst.click/companies/bevi) | Associate Product Manager - Hardware | Boston | 32h | [Apply](https://job-boards.greenhouse.io/bevicareers/jobs/4544828009) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I 🛂 | New York, NY, USA | 11h | [Apply](https://www.google.com/about/careers/applications/jobs/results/81761498514236102) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Premium Member Experience 🛂 | San Bruno, CA, USA | 22h | [Apply](https://www.google.com/about/careers/applications/jobs/results/101006611312452294) |
+| [Bevi](https://findyourrolefirst.click/companies/bevi) | Associate Product Manager - Hardware | Boston | 2d | [Apply](https://job-boards.greenhouse.io/bevicareers/jobs/4544828009) |
 | [Spscommerce](https://findyourrolefirst.click/companies/spscommerce) | Associate Product Manager | US AR Rogers Office | 2d | [Apply](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) |
+| [Muellerwaterproducts](https://findyourrolefirst.click/companies/muellerwaterproducts) | Associate Product Manager | Chattanooga, TN | 6d | [Apply](https://muellerwaterproducts.wd5.myworkdayjobs.com/mueller/job/Chattanooga-TN/Associate-Product-Manager_R6951) |
 
 ## Data, analytics and AI
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Data Scientist - PhD Early Career - Economy 🛂 | San Mateo, CA, United States | 2h | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
-| [Starfish](https://findyourrolefirst.click/companies/starfish) | Entry-Level Systems Engineer/Analyst | Redstone Arsenal, AL | 27h | [Apply](https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1) |
-| [Frs](https://findyourrolefirst.click/companies/frs) | Data Scientist Associate/Data Scientist | Cleveland OH \(\+2 more\) | 27h | [Apply](https://rb.wd5.myworkdayjobs.com/frs/job/Cleveland-OH/Data-Scientist-Associate-Data-Scientist_R-0000034279) |
-| [Qualcomm](https://findyourrolefirst.click/companies/qualcomm) | Associate Data Scientist 🛂 | San Diego, CA, US | 27h | [Apply](https://qualcomm.eightfold.ai/careers/job/446722543799) |
+| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Data Scientist - PhD Early Career - Economy 🛂 | San Mateo, CA, United States | 19h | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
+| [Starfish](https://findyourrolefirst.click/companies/starfish) | Entry-Level Systems Engineer/Analyst | Redstone Arsenal, AL | 44h | [Apply](https://starfish.wd501.myworkdayjobs.com/careers/job/Redstone-Arsenal-AL/Entry-Level-Systems-Engineer-Analyst_R2298-1) |
+| [Frs](https://findyourrolefirst.click/companies/frs) | Data Scientist Associate/Data Scientist | Cleveland OH \(\+2 more\) | 44h | [Apply](https://rb.wd5.myworkdayjobs.com/frs/job/Cleveland-OH/Data-Scientist-Associate-Data-Scientist_R-0000034279) |
+| [Qualcomm](https://findyourrolefirst.click/companies/qualcomm) | Associate Data Scientist 🛂 | San Diego, CA, US | 44h | [Apply](https://qualcomm.eightfold.ai/careers/job/446722543799) |
 | [Accenture Federal Services](https://findyourrolefirst.click/companies/accenture-federal-services) | Junior Data Analyst \(Crystal City, VA\) | Crystal City, VA | 2d | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) |
 | [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Programmer Analyst - Marketing Analytics \(entry-level data scientist\) | Germantown, MD | 2d | [Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3/apply) |
 | [Invesco](https://findyourrolefirst.click/companies/invesco) | Early Career Analyst - Real Estate \(Data Science\) | Dallas, Texas | 6d | [Apply](https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1) |
@@ -50,82 +53,82 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| RxVantage | Sales Development Representative | Remote- US | 3h | [Apply](https://jobs.ashbyhq.com/rxvantage/665d6fdb-4af3-48c3-885f-be90ceccf179/application) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry Level / Hospitality Support Coordinator / Online | California | 4h | [Apply](https://jobs.lever.co/destinationknot/18d1ce28-5827-455b-953d-82f976582ee7/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online Reservations & Guest Support Specialist – Entry Level | Seattle, Washington | 5h | [Apply](https://jobs.lever.co/destinationknot/b0ddefdd-ad50-482a-93ac-da7d7654671f/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online / Entry Level / Hospitality Support Coordinator | Arizona | 5h | [Apply](https://jobs.lever.co/destinationknot/b2b3fd50-7e9a-407d-9190-5d2ecd8772bc/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Fully Remote / Travel Customer Support / Entry Level | Maryland | 5h | [Apply](https://jobs.lever.co/destinationknot/d0173b84-dc9b-4d9e-a702-833e08a50296/apply) |
-| [Lithic](https://findyourrolefirst.click/companies/lithic) | Business Operations Associate, Privacy.com | New York, New York, United States | 5h | [Apply](https://job-boards.greenhouse.io/lithic/jobs/6288887004) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online - Trip Planning Support Advisor- Entry Level | New York | 5h | [Apply](https://jobs.lever.co/destinationknot/ae157d72-af01-46a8-b910-975a5c4d4e1b/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level - Customer Service – Booking Hotels  / Work From Home | Indiana | 6h | [Apply](https://jobs.lever.co/destinationknot/b7149a97-b3cb-49eb-8e6e-fdf91a405cca/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Remote Travel Client Support Representative –Entry Level | New York | 7h | [Apply](https://jobs.lever.co/destinationknot/68147428-3392-4dc2-b322-f03e6f78cc84/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online / Entry Level / Client Itinerary Support Specialist | Dallas, Texas | 7h | [Apply](https://jobs.lever.co/destinationknot/2c0972ef-7285-4d06-bc0e-aff23d6ad509/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online - Hotel Customer Service Coordinator - Entry Level | Maryland | 7h | [Apply](https://jobs.lever.co/destinationknot/5e3ff83e-f01a-4fba-9e0e-663e4743e950/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Fully Remote / Travel Customer Support / Entry-Level | Ohio | 9h | [Apply](https://jobs.lever.co/destinationknot/c88b3dec-6c89-465c-bb7b-180018f751c7/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level / Vacation Support Specialist / Work From Home | Tennessee | 9h | [Apply](https://jobs.lever.co/destinationknot/f97f9257-3322-4bc2-9706-78625857054c/apply) |
-| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level Hospitality Support Coordinator | Houston, Texas | 9h | [Apply](https://jobs.lever.co/destinationknot/b8e08adb-b47e-4bff-90ba-9cb321c3fd82/apply) |
-| [AvePoint](https://findyourrolefirst.click/companies/avepoint) | Sales Development Representative | New York, NY, USA | 14h | [Apply](https://www.avepoint.com/careers/job-detail?gh_jid=8473064) |
-| [Workiva](https://findyourrolefirst.click/companies/workiva) | Associate Account Executive - Corporate Commercial Expansions | USA - Remote | 27h | [Apply](https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Associate-Account-Executive---Corporate-Commercial-Expansions_R12926) |
-| [Scripps](https://findyourrolefirst.click/companies/scripps) | Associate Account Executive, Scripps Sports-Nashville | Nashville, TN - WTVF | 27h | [Apply](https://scripps.wd115.myworkdayjobs.com/scripps_careers/job/Nashville-TN---WTVF/Associate-Account-Executive--Scripps-Sports-Nashville_JR037158-2) |
-| [Fullsteam](https://findyourrolefirst.click/companies/fullsteam) | Sales Development Representative, Limo Anywhere | Remote - US | 27h | [Apply](https://fullsteam.wd1.myworkdayjobs.com/external/job/Remote---US/Sales-Development-Representative--Limo-Anywhere_JR102377) |
-| [Troc](https://findyourrolefirst.click/companies/troc) | Associate Account Executive | Florida \(\+3 more\) | 27h | [Apply](https://troc.wd501.myworkdayjobs.com/troc_external/job/Florida/Associate-Account-Executive_JR102391) |
-| [SavvyMoney](https://findyourrolefirst.click/companies/savvymoney) | Sales Development Representative \(Dublin, CA\) | US Remote | 28h | [Apply](https://jobs.ashbyhq.com/savvymoney/a4f07373-bfff-4cda-92c8-8d3b8e7add9a/application) |
-| SchoolMint | Sales Development Representative | Lafayette, Louisiana | 28h | [Apply](https://job-boards.greenhouse.io/schoolmint/jobs/8977297002) |
-| [Maven AGI](https://findyourrolefirst.click/companies/maven-agi) | Sales Development Representative - SF | San Francisco | 33h | [Apply](https://jobs.ashbyhq.com/maven-agi/7d4eabaa-6545-40bf-a56e-1a58e834d1e8/application) |
-| [3MG Roofing & Solar](https://findyourrolefirst.click/companies/3mg-roofing-solar) | Entry-Level Outside Sales Representative – Roofing | Raleigh, North Carolina | 35h | [Apply](https://job-boards.greenhouse.io/3mgroofing/jobs/4544513009) |
-| SuperDial | Enterprise Sales Development Representative, Provider Organizations & Health Systems | New York City | 35h | [Apply](https://jobs.ashbyhq.com/superdial/2d894b77-a1f4-40ae-b9bb-7c96951803b9/application) |
-| [OfficeSpace Software](https://findyourrolefirst.click/companies/officespace-software) | Sales Development Representative \(Entry-Level, Hybrid\) | Atlanta GA | 36h | [Apply](https://job-boards.greenhouse.io/officespacesoftware/jobs/5506455008) |
-| [OfficeSpace Software](https://findyourrolefirst.click/companies/officespace-software) | Sales Development Representative, Enterprise \(Hybrid\) | Atlanta GA | 36h | [Apply](https://job-boards.greenhouse.io/officespacesoftware/jobs/5506452008) |
-| [Skydio](https://findyourrolefirst.click/companies/skydio) | Field Marketing Associate 🛂 | US Remote | 37h | [Apply](https://jobs.ashbyhq.com/skydio/3950a007-d8a8-4d9b-ad82-997d76149bf4/application) |
-| [NICE](https://findyourrolefirst.click/companies/nice) | Sales Development Representative | USA - Sandy, UT | 37h | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5071802101?gh_jid=5071802101) |
-| [Guardsquare](https://findyourrolefirst.click/companies/guardsquare) | Sales Development Representative - North America | Boston \(US\) | 37h | [Apply](https://job-boards.greenhouse.io/guardsquare/jobs/8468592) |
-| [Grafana Labs](https://findyourrolefirst.click/companies/grafana-labs) | Sales Development Representative / NYC or Boston / Remote | United States \(Remote\) | 38h | [Apply](https://job-boards.greenhouse.io/grafanalabs/jobs/6285055004) |
+| [Nordic Naturals](https://findyourrolefirst.click/companies/nordic-naturals) | Lifecycle & Retention Marketing Associate, eCommerce | Watsonville, CA | 2h | [Apply](https://job-boards.greenhouse.io/nordicnaturals/jobs/4487611009) |
+| [Chime Financial, Inc](https://findyourrolefirst.click/companies/chime-financial-inc) | Sales Development Representative 🛂 | New York, NY, USA | 2h | [Apply](https://boards.greenhouse.io/chime/jobs/8972273002?gh_jid=8972273002) |
+| [Mapbox](https://findyourrolefirst.click/companies/mapbox) | Sales Development Representative | Mapbox US | 2h | [Apply](https://jobs.ashbyhq.com/Mapbox/d150976a-219c-4370-8c23-3e82942f3eed/application) |
+| Apptegy | Sales Development Representative | Little Rock, Arkansas | 4h | [Apply](https://www.apptegy.com/careers/?gh_jid=4482483009) |
+| [Iru](https://findyourrolefirst.click/companies/iru) | Sales Development Representative | Miami | 5h | [Apply](https://jobs.lever.co/iru/9a4801aa-bc5a-4f50-b6e0-3f7cad346cad/apply) |
+| Gymshark | Creator & Influencer Marketing Associate | New York | 6h | [Apply](https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101) |
+| RxVantage | Sales Development Representative | Remote- US | 21h | [Apply](https://jobs.ashbyhq.com/rxvantage/665d6fdb-4af3-48c3-885f-be90ceccf179/application) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry Level / Hospitality Support Coordinator / Online | California | 22h | [Apply](https://jobs.lever.co/destinationknot/18d1ce28-5827-455b-953d-82f976582ee7/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online Reservations & Guest Support Specialist – Entry Level | Seattle, Washington | 22h | [Apply](https://jobs.lever.co/destinationknot/b0ddefdd-ad50-482a-93ac-da7d7654671f/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online / Entry Level / Hospitality Support Coordinator | Arizona | 22h | [Apply](https://jobs.lever.co/destinationknot/b2b3fd50-7e9a-407d-9190-5d2ecd8772bc/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Fully Remote / Travel Customer Support / Entry Level | Maryland | 22h | [Apply](https://jobs.lever.co/destinationknot/d0173b84-dc9b-4d9e-a702-833e08a50296/apply) |
+| [Lithic](https://findyourrolefirst.click/companies/lithic) | Business Operations Associate, Privacy.com | New York, New York, United States | 22h | [Apply](https://job-boards.greenhouse.io/lithic/jobs/6288887004) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online - Trip Planning Support Advisor- Entry Level | New York | 23h | [Apply](https://jobs.lever.co/destinationknot/ae157d72-af01-46a8-b910-975a5c4d4e1b/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level - Customer Service – Booking Hotels  / Work From Home | Indiana | 24h | [Apply](https://jobs.lever.co/destinationknot/b7149a97-b3cb-49eb-8e6e-fdf91a405cca/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Remote Travel Client Support Representative –Entry Level | New York | 24h | [Apply](https://jobs.lever.co/destinationknot/68147428-3392-4dc2-b322-f03e6f78cc84/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online / Entry Level / Client Itinerary Support Specialist | Dallas, Texas | 25h | [Apply](https://jobs.lever.co/destinationknot/2c0972ef-7285-4d06-bc0e-aff23d6ad509/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online - Hotel Customer Service Coordinator - Entry Level | Maryland | 25h | [Apply](https://jobs.lever.co/destinationknot/5e3ff83e-f01a-4fba-9e0e-663e4743e950/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Fully Remote / Travel Customer Support / Entry-Level | Ohio | 26h | [Apply](https://jobs.lever.co/destinationknot/c88b3dec-6c89-465c-bb7b-180018f751c7/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level / Vacation Support Specialist / Work From Home | Tennessee | 26h | [Apply](https://jobs.lever.co/destinationknot/f97f9257-3322-4bc2-9706-78625857054c/apply) |
+| [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level Hospitality Support Coordinator | Houston, Texas | 27h | [Apply](https://jobs.lever.co/destinationknot/b8e08adb-b47e-4bff-90ba-9cb321c3fd82/apply) |
+| [AvePoint](https://findyourrolefirst.click/companies/avepoint) | Sales Development Representative | Chicago, IL, United States | 31h | [Apply](https://www.avepoint.com/careers/job-detail?gh_jid=8465033) |
+| [Workiva](https://findyourrolefirst.click/companies/workiva) | Associate Account Executive - Corporate Commercial Expansions | USA - Remote | 44h | [Apply](https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/Associate-Account-Executive---Corporate-Commercial-Expansions_R12926) |
+| [Scripps](https://findyourrolefirst.click/companies/scripps) | Associate Account Executive, Scripps Sports-Nashville | Nashville, TN - WTVF | 44h | [Apply](https://scripps.wd115.myworkdayjobs.com/scripps_careers/job/Nashville-TN---WTVF/Associate-Account-Executive--Scripps-Sports-Nashville_JR037158-2) |
+| [Fullsteam](https://findyourrolefirst.click/companies/fullsteam) | Sales Development Representative, Limo Anywhere | Remote - US | 44h | [Apply](https://fullsteam.wd1.myworkdayjobs.com/external/job/Remote---US/Sales-Development-Representative--Limo-Anywhere_JR102377) |
+| [Troc](https://findyourrolefirst.click/companies/troc) | Associate Account Executive | Florida \(\+3 more\) | 44h | [Apply](https://troc.wd501.myworkdayjobs.com/troc_external/job/Florida/Associate-Account-Executive_JR102391) |
+| [SavvyMoney](https://findyourrolefirst.click/companies/savvymoney) | Sales Development Representative \(Dublin, CA\) | US Remote | 45h | [Apply](https://jobs.ashbyhq.com/savvymoney/a4f07373-bfff-4cda-92c8-8d3b8e7add9a/application) |
+| SchoolMint | Sales Development Representative | Lafayette, Louisiana | 46h | [Apply](https://job-boards.greenhouse.io/schoolmint/jobs/8977297002) |
+| [Maven AGI](https://findyourrolefirst.click/companies/maven-agi) | Sales Development Representative - SF | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/maven-agi/7d4eabaa-6545-40bf-a56e-1a58e834d1e8/application) |
+| [3MG Roofing & Solar](https://findyourrolefirst.click/companies/3mg-roofing-solar) | Entry-Level Outside Sales Representative – Roofing | Raleigh, North Carolina | 2d | [Apply](https://job-boards.greenhouse.io/3mgroofing/jobs/4544513009) |
+| SuperDial | Enterprise Sales Development Representative, Provider Organizations & Health Systems | New York City | 2d | [Apply](https://jobs.ashbyhq.com/superdial/2d894b77-a1f4-40ae-b9bb-7c96951803b9/application) |
+| [OfficeSpace Software](https://findyourrolefirst.click/companies/officespace-software) | Sales Development Representative \(Entry-Level, Hybrid\) | Atlanta GA | 2d | [Apply](https://job-boards.greenhouse.io/officespacesoftware/jobs/5506455008) |
+| [OfficeSpace Software](https://findyourrolefirst.click/companies/officespace-software) | Sales Development Representative, Enterprise \(Hybrid\) | Atlanta GA | 2d | [Apply](https://job-boards.greenhouse.io/officespacesoftware/jobs/5506452008) |
+| [Skydio](https://findyourrolefirst.click/companies/skydio) | Field Marketing Associate 🛂 | US Remote | 2d | [Apply](https://jobs.ashbyhq.com/skydio/3950a007-d8a8-4d9b-ad82-997d76149bf4/application) |
+| [NICE](https://findyourrolefirst.click/companies/nice) | Sales Development Representative | USA - Sandy, UT | 2d | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5071802101?gh_jid=5071802101) |
+| [Guardsquare](https://findyourrolefirst.click/companies/guardsquare) | Sales Development Representative - North America | Boston \(US\) | 2d | [Apply](https://job-boards.greenhouse.io/guardsquare/jobs/8468592) |
+| [Grafana Labs](https://findyourrolefirst.click/companies/grafana-labs) | Sales Development Representative / NYC or Boston / Remote | United States \(Remote\) | 2d | [Apply](https://job-boards.greenhouse.io/grafanalabs/jobs/6285055004) |
 | [Modmed](https://findyourrolefirst.click/companies/modmed) | Sales Development Representative | Boca Raton, FL | 2d | [Apply](https://modmed.wd501.myworkdayjobs.com/modmed12/job/Boca-Raton-FL/Sales-Development-Representative_R4404) |
 | [Salesforce](https://findyourrolefirst.click/companies/salesforce) | Sales Development Representative, Nonprofit \(Early Career\) 🛂 | Illinois - Chicago | 2d | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1) |
 | Monograph | Sales Development Representative | Phoenix, Arizona | 2d | [Apply](https://monograph.com/careers-post?gh_jid=6284291004) |
 | Monograph | Associate Sales Development Representative | Phoenix, Arizona | 2d | [Apply](https://monograph.com/careers-post?gh_jid=6284318004) |
-| [GCM Grosvenor](https://findyourrolefirst.click/companies/gcm-grosvenor) | Wealth Channel Marketing, Associate | Chicago, Illinois, United States; New York, New York, United | 2d | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8228803003) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New-Grad | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/Clera/5bcfc047-a593-407d-8c3b-c63f07f85edc/application) |
-| [Daylight Security](https://findyourrolefirst.click/companies/daylight-security) | Sales Development Representative | US - Remote | 2d | [Apply](https://job-boards.greenhouse.io/daylightsecurity/jobs/4520276009) |
+| [GCM Grosvenor](https://findyourrolefirst.click/companies/gcm-grosvenor) | Wealth Channel Marketing, Associate | Chicago, Illinois, United States; New York, New York, United | 3d | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8228803003) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New-Grad | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/Clera/5bcfc047-a593-407d-8c3b-c63f07f85edc/application) |
+| [Daylight Security](https://findyourrolefirst.click/companies/daylight-security) | Sales Development Representative | US - Remote | 3d | [Apply](https://job-boards.greenhouse.io/daylightsecurity/jobs/4520276009) |
 | [Quirchfoods](https://findyourrolefirst.click/companies/quirchfoods) | Associate Account Executive | Coral Gables Florida \(\+6 more\) | 3d | [Apply](https://quirchfoods.wd12.myworkdayjobs.com/quirch_foods/job/Coral-Gables-Florida/Associate-Account-Executive_JR103213) |
 | [Procore](https://findyourrolefirst.click/companies/procore) | Strategic Sales Development Representative \(Hybrid\) | US - Texas - Austin | 3d | [Apply](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---Texas---Austin/Strategic-Sales-Development-Representative--Hybrid-_R0018635) |
 | [Sephora](https://findyourrolefirst.click/companies/sephora) | Business Operations Associate Manager | San Francisco, CA, United States | 3d | [Apply](https://jobs.sephora.com/USA/job/San-Francisco-Business-Operations-Associate-Manager-CA-USA_520562/1380138955/) |
-| [HP](https://findyourrolefirst.click/companies/hp) | Business Operations Associate | Chennai, TN, IN \(\+1 more\) | 3d | [Apply](https://hp.eightfold.ai/careers/job/45205096) |
 | [Remote People](https://findyourrolefirst.click/companies/remote-people) | Sales Development Representative \(SDR\) US | Remote - US | 3d | [Apply](https://job-boards.eu.greenhouse.io/remotepeople/jobs/5071799101) |
-| [Siro](https://findyourrolefirst.click/companies/siro) | Marketing Associate | New York | 3d | [Apply](https://jobs.ashbyhq.com/Siro/96fb9223-ade7-48b6-869d-afef73127075/application) |
-| [Forter](https://findyourrolefirst.click/companies/forter) | Enterprise Sales Development Representative | United States - New York | 3d | [Apply](https://job-boards.greenhouse.io/forter/jobs/8972321002) |
-| [Atlassian](https://findyourrolefirst.click/companies/atlassian) | Lifecycle Marketing Associate, 2027 Graduate U.S. | San Francisco - United States - San Francisco, California 94 | 3d | [Apply](https://www.atlassian.com/company/careers/details/26001) |
-| [Ping Identity](https://findyourrolefirst.click/companies/ping-identity) | Sales Development Representative- Austin, TX | USA - Austin, TX - Hybrid | 3d | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8962719002) |
-| [AMAROK](https://findyourrolefirst.click/companies/amarok) | Outside Sales Development Representative | Orange County & San Diego | 3d | [Apply](https://job-boards.greenhouse.io/amarok/jobs/6280127004) |
-| Steer | Business Development Representative - Entry Level\! | Waltham, Massachusetts, United States | 3d | [Apply](https://job-boards.greenhouse.io/steercrm/jobs/5318537007) |
+| [Siro](https://findyourrolefirst.click/companies/siro) | Marketing Associate | New York | 4d | [Apply](https://jobs.ashbyhq.com/Siro/96fb9223-ade7-48b6-869d-afef73127075/application) |
+| [Forter](https://findyourrolefirst.click/companies/forter) | Enterprise Sales Development Representative | United States - New York | 4d | [Apply](https://job-boards.greenhouse.io/forter/jobs/8972321002) |
+| [Atlassian](https://findyourrolefirst.click/companies/atlassian) | Lifecycle Marketing Associate, 2027 Graduate U.S. | San Francisco - United States - San Francisco, California 94 | 4d | [Apply](https://www.atlassian.com/company/careers/details/26001) |
+| [Ping Identity](https://findyourrolefirst.click/companies/ping-identity) | Sales Development Representative- Austin, TX | USA - Austin, TX - Hybrid | 4d | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8962719002) |
+| [AMAROK](https://findyourrolefirst.click/companies/amarok) | Outside Sales Development Representative | Orange County & San Diego | 4d | [Apply](https://job-boards.greenhouse.io/amarok/jobs/6280127004) |
+| Steer | Business Development Representative - Entry Level\! | Waltham, Massachusetts, United States | 4d | [Apply](https://job-boards.greenhouse.io/steercrm/jobs/5318537007) |
+| [Echo Logistics](https://findyourrolefirst.click/companies/echo-logistics) | Sales Development Representative - Detroit | Troy, MI | 4d | [Apply](https://echo.wd1.myworkdayjobs.com/echo_logistics/job/Troy-MI/Sales-Development-Representative---Detroit_R4959) |
 | [Nwis](https://findyourrolefirst.click/companies/nwis) | IT Operations Support Specialist, Entry Level | VA554: 22700 Ladbrook Drive Northwoods, Sterling, VA | 4d | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA554-22700-Ladbrook-Drive-Northwoods-Sterling-VA/IT-Operations-Support-Specialist--Entry-Level_JR102301) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 4d | [Apply](https://jobs.ashbyhq.com/Clera/93975447-d4d0-4c0e-9a54-4d00dc5c6e7a/application) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/Clera/93975447-d4d0-4c0e-9a54-4d00dc5c6e7a/application) |
 | [Storable](https://findyourrolefirst.click/companies/storable) | Sales Development Representative | United States | 6d | [Apply](https://www.storable.com/about-us/culture/careers/?gh_jid=6280773004) |
 | [Publicis Groupe](https://findyourrolefirst.click/companies/publicis-groupe) | Sales Development Representative | Chicago, Illinois; New York, New York; Boston, Massachusetts | 6d | [Apply](https://careers.publicisgroupe.com/jobs/184676?lang=en-us) |
 | [Wealth.com](https://findyourrolefirst.click/companies/wealth-com) | Associate Account Executive - Outbound | Remote, United States | 6d | [Apply](https://jobs.ashbyhq.com/wealth-com/ae9b8c72-7764-4cdd-a4b7-b3df415d02e3/application) |
 | Sourcegraph | Sales Development Representative - Austin, TX \[IC1\] | Austin, TX | 6d | [Apply](https://job-boards.greenhouse.io/sourcegraph91/jobs/6279022004) |
-| [Suvoda](https://findyourrolefirst.click/companies/suvoda) | Sales Development Representative | Portland, Oregon | 6d | [Apply](https://www.suvoda.com/careers/job-openings?gh_jid=8973244002) |
-| [Asset Living](https://findyourrolefirst.click/companies/asset-living) | Marketing Associate | Los Angeles, CA | 6d | [Apply](https://job-boards.greenhouse.io/assetliving/jobs/6281130004) |
-| [Townsquare Interactive](https://findyourrolefirst.click/companies/townsquare-interactive) | Sales Development Representative | Charlotte, NC | 6d | [Apply](https://careers.townsquareinteractive.com/jobs/?gh_jid=8447779) |
-| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Atlanta, Georgia, United States | 6d | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8972146002) |
 
 ## Software engineering
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Netic](https://findyourrolefirst.click/companies/netic) | Software Engineer, Product \(New Grad\) | San Francisco | 2h | [Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application) |
-| Gauntlet | Quant Developer \(Early Career\) | New York City / San Francisco / Los Angeles / Remote | 10h | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
+| [Netic](https://findyourrolefirst.click/companies/netic) | Software Engineer, Product \(New Grad\) | San Francisco | 19h | [Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application) |
+| Gauntlet | Quant Developer \(Early Career\) | New York City / San Francisco / Los Angeles / Remote | 28h | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
+| [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Engineer I, Payments 🛂 | San Francisco, California, USA | 44h | [Apply](https://account.amazon.jobs/jobs/10605073/apply) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Engineer I, Ads 🛂 | San Francisco, California, USA | 2d | [Apply](https://account.amazon.jobs/jobs/10621279/apply) |
-| [Quantum Space](https://findyourrolefirst.click/companies/quantum-space) | Flight Software Engineer I | Rockville, MD or Hawthorne, CA or Tulsa, OK | 2d | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
-| [GRVTY](https://findyourrolefirst.click/companies/grvty) | Junior Software Engineer | Sterling, Virginia, United States | 2d | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009) |
-| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Flight Software Engineer I | Littleton, CO | 2d | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
-| [MetroStar](https://findyourrolefirst.click/companies/metrostar) | Associate Software Engineer \(6932\) | Hybrid - Reston, VA | 2d | [Apply](https://metrostar.com/job-post/?gh_jid=8228702003) |
+| [Quantum Space](https://findyourrolefirst.click/companies/quantum-space) | Flight Software Engineer I | Rockville, MD or Hawthorne, CA or Tulsa, OK | 3d | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
+| [GRVTY](https://findyourrolefirst.click/companies/grvty) | Junior Software Engineer | Sterling, Virginia, United States | 3d | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009) |
+| [Rocket Lab Corporation](https://findyourrolefirst.click/companies/rocket-lab-corporation) | Flight Software Engineer I | Littleton, CO | 3d | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
+| [MetroStar](https://findyourrolefirst.click/companies/metrostar) | Associate Software Engineer \(6932\) | Hybrid - Reston, VA | 3d | [Apply](https://metrostar.com/job-post/?gh_jid=8228702003) |
 | DHI Group, Inc. | Associate Software Engineer | Denver, CO; Des Moines, IA; Field | 3d | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
-| [Built Technologies](https://findyourrolefirst.click/companies/built-technologies) | Software Engineer I - Internal Tooling | Nashville, Tennessee, United States | 3d | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
+| [Built Technologies](https://findyourrolefirst.click/companies/built-technologies) | Software Engineer I - Internal Tooling | Nashville, Tennessee, United States | 4d | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
 | [Morgan Stanley](https://findyourrolefirst.click/companies/morgan-stanley) | Associate, Software Engineer 🛂 | Alpharetta, GA, US | 4d | [Apply](https://morganstanley.eightfold.ai/careers/job/549798011139) |
-| [Affirm](https://findyourrolefirst.click/companies/affirm) | Software Engineer I, Backend 🛂 | Remote US | 6d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| [ClearEdge](https://findyourrolefirst.click/companies/clearedge) | Software Engineer I | Annapolis Junction, MD | 6d | [Apply](https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c/apply) |
-| [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Ads | San Francisco, CA | 6d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
 
 ---
 
