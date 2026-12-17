@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 69 open roles · 22 posted in the last 48 hours
+### 68 open roles · 21 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 17, 2026, 02:28 UTC
+Last update: December 17, 2026, 09:55 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,7 +16,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (4)
-- [Data, analytics and AI](#data-analytics-and-ai) (5)
+- [Data, analytics and AI](#data-analytics-and-ai) (4)
 - [Design](#design) (0)
 - [Business, marketing and operations](#business-marketing-and-operations) (52)
 - [Software engineering](#software-engineering) (8)
@@ -25,20 +25,19 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Anduril Industries](https://findyourrolefirst.click/companies/anduril-industries) | 2027 New Grad Product Manager | Costa Mesa, California, United States; Washington, District  | 7h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) |
-| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 31h | [Apply](https://jobs.ashbyhq.com/spoton/3444e76f-dcd5-4768-a09b-e25e18a985c5/application) |
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I 🛂 | New York, NY, USA | 5d | [Apply](https://www.google.com/about/careers/applications/jobs/results/81761498514236102) |
+| [Anduril Industries](https://findyourrolefirst.click/companies/anduril-industries) | 2027 New Grad Product Manager | Costa Mesa, California, United States; Washington, District  | 14h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) |
+| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 38h | [Apply](https://jobs.ashbyhq.com/spoton/3444e76f-dcd5-4768-a09b-e25e18a985c5/application) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I 🛂 | New York, NY, USA | 6d | [Apply](https://www.google.com/about/careers/applications/jobs/results/81761498514236102) |
 | [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Premium Member Experience 🛂 | San Bruno, CA, USA | 6d | [Apply](https://www.google.com/about/careers/applications/jobs/results/101006611312452294) |
 
 ## Data, analytics and AI
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Machine Learning Engineer, Early Career 🛂 | San Mateo, CA, United States | 27h | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Machine Learning Engineer, Early Career 🛂 | San Mateo, CA, United States | 34h | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | [ATOMS Careers page](https://findyourrolefirst.click/companies/atoms-careers-page) | AI Researcher - New Grad \(BS/MS\) | San Francisco, CA | 5d | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002) |
 | [ATOMS Careers page](https://findyourrolefirst.click/companies/atoms-careers-page) | AI Researcher - New Grad \(PhD\) | San Francisco, CA | 5d | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) |
 | [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Data Scientist - PhD Early Career - Economy 🛂 | San Mateo, CA, United States | 6d | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
-| [Appliedis](https://findyourrolefirst.click/companies/appliedis) | Associate Data Analyst | Client Site - Clarksburg, WV | 6d | [Apply](https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Client-Site---Clarksburg-WV/Associate-Data-Analyst_JR2026001497-2) |
 
 ## Design
 
@@ -50,22 +49,22 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [WRITER](https://findyourrolefirst.click/companies/writer) | Sales development representative \(US\) | San Francisco, CA | 2h | [Apply](https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5/application) |
-| [Orchestra](https://findyourrolefirst.click/companies/orchestra) | Associate Account Executive, Public Affairs | New York, N.Y. or Washington, D.C. | 3h | [Apply](https://job-boards.greenhouse.io/orchestra/jobs/8989401002) |
-| [9fin](https://findyourrolefirst.click/companies/9fin) | Sales Development Representative | New York | 4h | [Apply](https://jobs.ashbyhq.com/9fin/755f5956-f0c9-433c-acc9-4e5bcb8e0177/application) |
-| [Instawork](https://findyourrolefirst.click/companies/instawork) | Sales Development Representative, Instawork Hiring | San Francisco, California, United States | 5h | [Apply](https://job-boards.greenhouse.io/instawork/jobs/4736910006) |
-| [Ramp](https://findyourrolefirst.click/companies/ramp) | Sales Development Representative / New Grad | New York, NY \(HQ\) | 8h | [Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88/application) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Grad | San Francisco | 9h | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866/application) |
-| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Greenwood, Indiana, United States | 12h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) |
-| [DoorDash USA](https://findyourrolefirst.click/companies/doordash-usa) | Sales Development Representative | Tempe, AZ | 14h | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) |
-| [Inworld](https://findyourrolefirst.click/companies/inworld) | Sales Development Representative | Mountain View, California, USA | 22h | [Apply](https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2/application) |
-| [Alkami](https://findyourrolefirst.click/companies/alkami) | Sales Development Representative \(MANTL\) | US Remote | 26h | [Apply](https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sales-Development-Representative--MANTL-_JR-000971) |
-| Matia | Business Operations Associate | Miami | 29h | [Apply](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c/application) |
-| Ascend | Sales Development Representative | San Francisco | 31h | [Apply](https://job-boards.greenhouse.io/ascend21/jobs/5511703008) |
-| [RVO Health](https://findyourrolefirst.click/companies/rvo-health) | Lifecycle Marketing Associate | Charlotte, North Carolina, United States | 32h | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4763329005) |
-| [The National Football League](https://findyourrolefirst.click/companies/the-national-football-league) | Marketing Associate | New York, New York, United States | 33h | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5493517008) |
-| [Habitat Health](https://findyourrolefirst.click/companies/habitat-health) | Growth Field Marketing Associate | California | 35h | [Apply](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) |
-| [Figure Lending](https://findyourrolefirst.click/companies/figure-lending) | Sales Development Representative | New York, NY; Charlotte, NC | 45h | [Apply](https://job-boards.greenhouse.io/figure/jobs/8965522002) |
+| [WRITER](https://findyourrolefirst.click/companies/writer) | Sales development representative \(US\) | San Francisco, CA | 10h | [Apply](https://jobs.ashbyhq.com/WRITER/30144ea0-2470-4a48-b3f2-dc4df798a9e5/application) |
+| [Orchestra](https://findyourrolefirst.click/companies/orchestra) | Associate Account Executive, Public Affairs | New York, N.Y. or Washington, D.C. | 11h | [Apply](https://job-boards.greenhouse.io/orchestra/jobs/8989401002) |
+| [9fin](https://findyourrolefirst.click/companies/9fin) | Sales Development Representative | New York | 12h | [Apply](https://jobs.ashbyhq.com/9fin/755f5956-f0c9-433c-acc9-4e5bcb8e0177/application) |
+| [Instawork](https://findyourrolefirst.click/companies/instawork) | Sales Development Representative, Instawork Hiring | San Francisco, California, United States | 12h | [Apply](https://job-boards.greenhouse.io/instawork/jobs/4736910006) |
+| [Ramp](https://findyourrolefirst.click/companies/ramp) | Sales Development Representative / New Grad | New York, NY \(HQ\) | 15h | [Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88/application) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Grad | San Francisco | 16h | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866/application) |
+| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Greenwood, Indiana, United States | 19h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) |
+| [DoorDash USA](https://findyourrolefirst.click/companies/doordash-usa) | Sales Development Representative | Tempe, AZ | 21h | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) |
+| [Inworld](https://findyourrolefirst.click/companies/inworld) | Sales Development Representative | Mountain View, California, USA | 29h | [Apply](https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2/application) |
+| [Alkami](https://findyourrolefirst.click/companies/alkami) | Sales Development Representative \(MANTL\) | US Remote | 33h | [Apply](https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sales-Development-Representative--MANTL-_JR-000971) |
+| Matia | Business Operations Associate | Miami | 37h | [Apply](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c/application) |
+| Ascend | Sales Development Representative | San Francisco | 39h | [Apply](https://job-boards.greenhouse.io/ascend21/jobs/5511703008) |
+| [RVO Health](https://findyourrolefirst.click/companies/rvo-health) | Lifecycle Marketing Associate | Charlotte, North Carolina, United States | 39h | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4763329005) |
+| [The National Football League](https://findyourrolefirst.click/companies/the-national-football-league) | Marketing Associate | New York, New York, United States | 41h | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5493517008) |
+| [Habitat Health](https://findyourrolefirst.click/companies/habitat-health) | Growth Field Marketing Associate | California | 43h | [Apply](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) |
+| [Figure Lending](https://findyourrolefirst.click/companies/figure-lending) | Sales Development Representative | New York, NY; Charlotte, NC | 2d | [Apply](https://job-boards.greenhouse.io/figure/jobs/8965522002) |
 | [Troc](https://findyourrolefirst.click/companies/troc) | Associate Account Executive | Dallas, TX 75019 | 2d | [Apply](https://troc.wd501.myworkdayjobs.com/troc_external/job/Dallas-TX-75019/Associate-Account-Executive_JR102401) |
 | [AVE by Korman Communities](https://findyourrolefirst.click/companies/ave-by-korman-communities) | Sales Development Representative | United States | 2d | [Apply](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4764414005) |
 | Visby Medical | Associate Product Marketing Manager | San Jose, CA | 2d | [Apply](https://jobs.lever.co/visby/1716d901-443e-4670-844c-c8caf3ca5ffb/apply) |
@@ -75,7 +74,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | Steer | Sales Development Representative - Entry Level\! | Waltham, Massachusetts, United States | 2d | [Apply](https://job-boards.greenhouse.io/steercrm/jobs/5326041007) |
 | [Bynder](https://findyourrolefirst.click/companies/bynder) | Sales Development Representative | Boston | 2d | [Apply](https://jobs.ashbyhq.com/bynder/9ebb9044-6fff-4a4c-8c3c-8efceb81af96/application) |
 | [Yougov](https://findyourrolefirst.click/companies/yougov) | Sales Development Representative \(SDR\) | Chicago, United States of America | 3d | [Apply](https://yougov.wd103.myworkdayjobs.com/yougov_external_careers/job/Chicago-United-States-of-America/Sales-Development-Representative--SDR-_JR1196) |
-| [Prosper AI](https://findyourrolefirst.click/companies/prosper-ai) | GTM Strategy & Operations Associate | New York City | 4d | [Apply](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d/application) |
+| [Prosper AI](https://findyourrolefirst.click/companies/prosper-ai) | GTM Strategy & Operations Associate | New York City | 5d | [Apply](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d/application) |
 | [Tanium](https://findyourrolefirst.click/companies/tanium) | Sales Development Representative - FED | Addison, TX | 5d | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8369411) |
 | UpKeep | Sales Development Representative | Los Angeles / Hybrid | 5d | [Apply](https://job-boards.greenhouse.io/upkeep/jobs/5506695008) |
 | [Kaseya Careers](https://findyourrolefirst.click/companies/kaseya-careers) | Manager, Sales Development Representative | Miami, FL | 5d | [Apply](https://www.kaseya.com/careers/jobs/id/6285265004/?gh_jid=6285265004) |
@@ -107,9 +106,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Engine Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 27h | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
-| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Frontend Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 27h | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
-| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Security Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 27h | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
+| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Engine Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 34h | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Frontend Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 34h | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Security Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 34h | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | [Tandemdiabetes](https://findyourrolefirst.click/companies/tandemdiabetes) | Embedded Software Engineer I | California - High Bluff | 2d | [Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1) |
 | [Nordsonhcm](https://findyourrolefirst.click/companies/nordsonhcm) | Software Engineer I | USA - California - Carlsbad | 2d | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
 | [SpaceX](https://findyourrolefirst.click/companies/spacex) | New Graduate Software Engineer \(Starshield\) | Hawthorne, CA | 5d | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
