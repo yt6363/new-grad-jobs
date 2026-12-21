@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 51 open roles · 1 posted in the last 48 hours
+### 52 open roles · 1 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 21, 2026, 02:09 UTC
+Last update: December 21, 2026, 08:57 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -19,7 +19,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 - [Data, analytics and AI](#data-analytics-and-ai) (1)
 - [Design](#design) (1)
 - [Business, marketing and operations](#business-marketing-and-operations) (36)
-- [Software engineering](#software-engineering) (11)
+- [Software engineering](#software-engineering) (12)
 
 ## Product management
 
@@ -44,7 +44,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | Salt Lake City | 9h | [Apply](https://jobs.ashbyhq.com/Clera/53bc2710-80c7-47ac-b2f7-0629bba869dc/application) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | Salt Lake City | 15h | [Apply](https://jobs.ashbyhq.com/Clera/53bc2710-80c7-47ac-b2f7-0629bba869dc/application) |
 | [AppZen, Inc.](https://findyourrolefirst.click/companies/appzen-inc) | Recruiting Coordinator \(New Grad\) | San Jose, California | 2d | [Apply](https://jobs.lever.co/appzen/8d933096-1d7a-420e-ba5e-d644664b7cb9/apply) |
 | [Windfall](https://findyourrolefirst.click/companies/windfall) | Sales Development Representative - Commercial Team | San Francisco | 2d | [Apply](https://jobs.lever.co/windfalldata/f6581f84-6a1e-4f65-9d60-a932dd59f54e/apply) |
 | Paradigm | Business Operations Associate | San Francisco, CA | 2d | [Apply](https://jobs.ashbyhq.com/Paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8/application) |
@@ -64,13 +64,13 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Grad | San Francisco | 4d | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866/application) |
 | [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Greenwood, Indiana, United States | 4d | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) |
 | [DoorDash USA](https://findyourrolefirst.click/companies/doordash-usa) | Sales Development Representative | Tempe, AZ | 4d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) |
-| [Inworld](https://findyourrolefirst.click/companies/inworld) | Sales Development Representative | Mountain View, California, USA | 4d | [Apply](https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2/application) |
+| [Inworld](https://findyourrolefirst.click/companies/inworld) | Sales Development Representative | Mountain View, California, USA | 5d | [Apply](https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2/application) |
 | [Alkami](https://findyourrolefirst.click/companies/alkami) | Sales Development Representative | US Remote | 5d | [Apply](https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sales-Development-Representative--MANTL-_JR-000971) |
 | Matia | Business Operations Associate | Miami | 5d | [Apply](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c/application) |
 | [RVO Health](https://findyourrolefirst.click/companies/rvo-health) | Lifecycle Marketing Associate | Charlotte, North Carolina, United States | 5d | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4763329005) |
 | [The National Football League](https://findyourrolefirst.click/companies/the-national-football-league) | Marketing Associate | New York, New York, United States | 5d | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5493517008) |
 | [Habitat Health](https://findyourrolefirst.click/companies/habitat-health) | Growth Field Marketing Associate | California | 5d | [Apply](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) |
-| [Figure Lending](https://findyourrolefirst.click/companies/figure-lending) | Sales Development Representative | New York, NY; Charlotte, NC | 5d | [Apply](https://job-boards.greenhouse.io/figure/jobs/8965522002) |
+| [Figure Lending](https://findyourrolefirst.click/companies/figure-lending) | Sales Development Representative | New York, NY; Charlotte, NC | 6d | [Apply](https://job-boards.greenhouse.io/figure/jobs/8965522002) |
 | [Troc](https://findyourrolefirst.click/companies/troc) | Associate Account Executive | Dallas, TX 75019 | 6d | [Apply](https://troc.wd501.myworkdayjobs.com/troc_external/job/Dallas-TX-75019/Associate-Account-Executive_JR102401) |
 | Kiva Confections | Trade Marketing Associate - West | California | 6d | [Apply](https://jobs.lever.co/kivaconfections/6b726920-bc42-472e-a466-660ce3c54d66/apply) |
 | [AVE by Korman Communities](https://findyourrolefirst.click/companies/ave-by-korman-communities) | Sales Development Representative | United States | 6d | [Apply](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4764414005) |
@@ -91,6 +91,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Engineer I, Product Engineering - Discovery & Recommendations 🛂 | San Francisco, California, USA | 3d | [Apply](https://account.amazon.jobs/jobs/10633738/apply) |
 | [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Creator Monetization | San Francisco, CA | 3d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
 | Gauntlet | Software Engineer \(Early Career\) | New York City / San Francisco / Los Angeles / Remote | 3d | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
+| [Wiley](https://findyourrolefirst.click/companies/wiley) | Associate Software Engineer - Build & Release Engineer | Remote, CO, USA | 5d | [Apply](https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602) |
 | [Symbotic](https://findyourrolefirst.click/companies/symbotic) | New Grad- Software Engineer, Integrated Testing 🛂 | USA Wilmington, MA - ITC | 5d | [Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) |
 | [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Engine Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 5d | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
 | [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Frontend Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 5d | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
