@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 48 open roles · 9 posted in the last 48 hours
+### 49 open roles · 10 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 22, 2026, 08:57 UTC
+Last update: December 22, 2026, 16:49 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -15,18 +15,19 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 ## Jump to
 
-- [Product management](#product-management) (4)
+- [Product management](#product-management) (5)
 - [Data, analytics and AI](#data-analytics-and-ai) (1)
 - [Design](#design) (1)
-- [Business, marketing and operations](#business-marketing-and-operations) (31)
-- [Software engineering](#software-engineering) (11)
+- [Business, marketing and operations](#business-marketing-and-operations) (32)
+- [Software engineering](#software-engineering) (10)
 
 ## Product management
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| Roark Capital | Associate Product Manager | Atlanta, GA | 16h | [Apply](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) |
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 23h | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
+| [Citi](https://findyourrolefirst.click/companies/citi) | Early Career Program Manager - Assistant Vice President | Chennai, TN, IN | 16h | [Apply](https://citi.eightfold.ai/careers/job/859039742740) |
+| Roark Capital | Associate Product Manager | Atlanta, GA | 24h | [Apply](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 31h | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
 | [Anduril Industries](https://findyourrolefirst.click/companies/anduril-industries) | 2027 New Grad Product Manager | Costa Mesa, California, United States; Washington, District  | 5d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) |
 | [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 6d | [Apply](https://jobs.ashbyhq.com/spoton/3444e76f-dcd5-4768-a09b-e25e18a985c5/application) |
 
@@ -46,12 +47,13 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [ZoomInfo Technologies LLC](https://findyourrolefirst.click/companies/zoominfo-technologies-llc) | Sales Development Representative I 🛂 | Bethesda, Maryland, United States; Vancouver, Washington, Un | 12h | [Apply](https://www.zoominfo.com/careers?gh_jid=8995585002) |
-| [Marketech International Corporation USA](https://findyourrolefirst.click/companies/marketech-international-corporation-usa) | Entry-Level Recruiter | Phoenix, AZ | 15h | [Apply](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 15h | [Apply](https://jobs.ashbyhq.com/Clera/beb238c9-6081-435d-b25b-0dfb2cbed126/application) |
-| [Metro Vein Centers](https://findyourrolefirst.click/companies/metro-vein-centers) | Sales Development Representative | United States | 16h | [Apply](https://job-boards.greenhouse.io/metroveincenters/jobs/4561984009) |
-| Vanteo | Sales Development Representative | Office   South Carolina \(\+39 more\) | 32h | [Apply](https://vanteo.wd108.myworkdayjobs.com/external_careers/job/Office---South-Carolina/Sales-Development-Representative_JR100185) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | Salt Lake City | 39h | [Apply](https://jobs.ashbyhq.com/Clera/53bc2710-80c7-47ac-b2f7-0629bba869dc/application) |
+| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate | College Park, MD, 20740 | 1h | [Apply](https://www.bozzuto.com/careers/job-search/5513672008/?gh_jid=5513672008) |
+| [ZoomInfo Technologies LLC](https://findyourrolefirst.click/companies/zoominfo-technologies-llc) | Sales Development Representative I 🛂 | Bethesda, Maryland, United States; Vancouver, Washington, Un | 20h | [Apply](https://www.zoominfo.com/careers?gh_jid=8995585002) |
+| [Marketech International Corporation USA](https://findyourrolefirst.click/companies/marketech-international-corporation-usa) | Entry-Level Recruiter | Phoenix, AZ | 23h | [Apply](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 23h | [Apply](https://jobs.ashbyhq.com/Clera/beb238c9-6081-435d-b25b-0dfb2cbed126/application) |
+| [Metro Vein Centers](https://findyourrolefirst.click/companies/metro-vein-centers) | Sales Development Representative | United States | 24h | [Apply](https://job-boards.greenhouse.io/metroveincenters/jobs/4561984009) |
+| Vanteo | Sales Development Representative | Office   South Carolina \(\+39 more\) | 40h | [Apply](https://vanteo.wd108.myworkdayjobs.com/external_careers/job/Office---South-Carolina/Sales-Development-Representative_JR100185) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | Salt Lake City | 47h | [Apply](https://jobs.ashbyhq.com/Clera/53bc2710-80c7-47ac-b2f7-0629bba869dc/application) |
 | [Redis](https://findyourrolefirst.click/companies/redis) | Sales Development Representative - Austin | United States | 2d | [Apply](https://jobs.ashbyhq.com/Redis/dc980e8a-2aa6-4bc3-8813-e59c6839028a/application) |
 | [AppZen, Inc.](https://findyourrolefirst.click/companies/appzen-inc) | Recruiting Coordinator \(New Grad\) | San Jose, California | 3d | [Apply](https://jobs.lever.co/appzen/8d933096-1d7a-420e-ba5e-d644664b7cb9/apply) |
 | [Windfall](https://findyourrolefirst.click/companies/windfall) | Sales Development Representative - Commercial Team | San Francisco | 3d | [Apply](https://jobs.lever.co/windfalldata/f6581f84-6a1e-4f65-9d60-a932dd59f54e/apply) |
@@ -69,26 +71,25 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Instawork](https://findyourrolefirst.click/companies/instawork) | Sales Development Representative, Instawork Hiring | San Francisco, California, United States | 5d | [Apply](https://job-boards.greenhouse.io/instawork/jobs/4736910006) |
 | [Ramp](https://findyourrolefirst.click/companies/ramp) | Sales Development Representative / New Grad | New York, NY \(HQ\) | 5d | [Apply](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88/application) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Growth & Marketing Intern / New Grad | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/Clera/5bf4d6bd-713e-4324-9294-4dc91cafc866/application) |
-| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Greenwood, Indiana, United States | 5d | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) |
-| [DoorDash USA](https://findyourrolefirst.click/companies/doordash-usa) | Sales Development Representative | Tempe, AZ | 5d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) |
+| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Greenwood, Indiana, United States | 6d | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) |
+| [DoorDash USA](https://findyourrolefirst.click/companies/doordash-usa) | Sales Development Representative | Tempe, AZ | 6d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) |
 | [Inworld](https://findyourrolefirst.click/companies/inworld) | Sales Development Representative | Mountain View, California, USA | 6d | [Apply](https://jobs.ashbyhq.com/inworld-ai/0d8d82c7-ad98-4301-8727-85fe143058f2/application) |
+| [Wasatchproperty](https://findyourrolefirst.click/companies/wasatchproperty) | Sales Development Representative - X \(Formerly Twitter\) | MarketStar AmCan - Ogden, UT - Hybrid | 6d | [Apply](https://wasatchproperty.wd1.myworkdayjobs.com/marketstarcareersnamer/job/MarketStar-AmCan---Ogden-UT---Hybrid/Sales-Development-Representative---X--Formerly-Twitter-_R23179) |
 | [Alkami](https://findyourrolefirst.click/companies/alkami) | Sales Development Representative | US Remote | 6d | [Apply](https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sales-Development-Representative--MANTL-_JR-000971) |
 | Matia | Business Operations Associate | Miami | 6d | [Apply](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c/application) |
 | [RVO Health](https://findyourrolefirst.click/companies/rvo-health) | Lifecycle Marketing Associate | Charlotte, North Carolina, United States | 6d | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4763329005) |
 | [The National Football League](https://findyourrolefirst.click/companies/the-national-football-league) | Marketing Associate | New York, New York, United States | 6d | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5493517008) |
-| [Habitat Health](https://findyourrolefirst.click/companies/habitat-health) | Growth Field Marketing Associate | California | 6d | [Apply](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) |
 
 ## Software engineering
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [tastylive](https://findyourrolefirst.click/companies/tastylive) | Junior Software Engineer | Chicago, IL | 13h | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
 | [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | 3d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
 | [SteerBridge](https://findyourrolefirst.click/companies/steerbridge) | Junior Software Engineer | Vienna, VA | 3d | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
 | [Hedge Specialty](https://findyourrolefirst.click/companies/hedge-specialty) | Software Engineer, New Grad | San Francisco - In Office | 3d | [Apply](https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Engineer I, Product Engineering - Discovery & Recommendations 🛂 | San Francisco, California, USA | 4d | [Apply](https://account.amazon.jobs/jobs/10633738/apply) |
 | [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Creator Monetization | San Francisco, CA | 4d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
-| Gauntlet | Software Engineer \(Early Career\) | New York City / San Francisco / Los Angeles / Remote | 4d | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
+| Gauntlet | Software Engineer \(Early Career\) | New York City / San Francisco / Los Angeles / Remote | 5d | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | [Symbotic](https://findyourrolefirst.click/companies/symbotic) | New Grad- Software Engineer, Integrated Testing 🛂 | USA Wilmington, MA - ITC | 6d | [Apply](https://symbotic.wd504.myworkdayjobs.com/symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) |
 | [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Engine Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 6d | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
 | [Roblox](https://findyourrolefirst.click/companies/roblox) | \[2027\] Frontend Software Engineer, Early Career 🛂 | San Mateo, CA, United States | 6d | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
