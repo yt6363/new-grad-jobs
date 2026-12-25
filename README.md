@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 45 open roles · 15 posted in the last 48 hours
+### 45 open roles · 14 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 25, 2026, 06:04 UTC
+Last update: December 25, 2026, 13:51 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,27 +16,28 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (4)
-- [Data, analytics and AI](#data-analytics-and-ai) (4)
+- [Data, analytics and AI](#data-analytics-and-ai) (5)
 - [Design](#design) (0)
-- [Business, marketing and operations](#business-marketing-and-operations) (30)
+- [Business, marketing and operations](#business-marketing-and-operations) (29)
 - [Software engineering](#software-engineering) (7)
 
 ## Product management
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 45h | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 2d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
 | [Citi](https://findyourrolefirst.click/companies/citi) | Early Career Program Manager - Assistant Vice President | Chennai, TN, IN | 3d | [Apply](https://citi.eightfold.ai/careers/job/859039742740) |
 | Roark Capital | Associate Product Manager | Atlanta, GA | 3d | [Apply](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) |
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 3d | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 4d | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
 
 ## Data, analytics and AI
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 30h | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
-| [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 33h | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
-| [Databricks](https://findyourrolefirst.click/companies/databricks) | AI FDE \(Forward Deployed Engineer\), Master’s/PhD New Grad \(2027\) 🛂 | New York City, New York; San Francisco, California | 35h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
+| [Matthey](https://findyourrolefirst.click/companies/matthey) | Quality Analyst - Entry Level | West Chester, PA – US | 3h | [Apply](https://matthey.wd3.myworkdayjobs.com/ext_career_site/job/West-Chester-PA--US/Quality-Analyst---Entry-Level_R-015876) |
+| [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 37h | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
+| [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 41h | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
+| [Databricks](https://findyourrolefirst.click/companies/databricks) | AI FDE \(Forward Deployed Engineer\), Master’s/PhD New Grad \(2027\) 🛂 | New York City, New York; San Francisco, California | 43h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | [Qualcomm](https://findyourrolefirst.click/companies/qualcomm) | Associate Data Scientist\_Supply Chain Analytics & AI 🛂 | San Diego, CA, US | 3d | [Apply](https://qualcomm.eightfold.ai/careers/job/446722813261) |
 
 ## Design
@@ -49,14 +50,14 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 28h | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
-| Swoogo | Sales Development Representative Manager | Remote - United States | 30h | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
-| Cie | Sales Development Representative | Irvine, California, United States | 32h | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
-| [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 33h | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 33h | [Apply](https://jobs.ashbyhq.com/Clera/5bc2c464-aa40-438e-a947-594fe1f7de3c/application) |
-| [Staffbase](https://findyourrolefirst.click/companies/staffbase) | Corporate Sales Development Representative | New York, New York, United States | 33h | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8999315002) |
-| [BambooHR](https://findyourrolefirst.click/companies/bamboohr) | Sales Development Representative | Utah / Hybrid | 36h | [Apply](https://job-boards.greenhouse.io/bamboohr17/jobs/6293772004) |
-| SpryPoint | Sales Development Representative | Atlanta, GA | 40h | [Apply](https://jobs.lever.co/sprypointservices/b29a90f2-437a-4c53-a40e-d42abd552daf/apply) |
+| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 36h | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
+| Swoogo | Sales Development Representative Manager | Remote - United States | 38h | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
+| Cie | Sales Development Representative | Irvine, California, United States | 40h | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
+| [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 41h | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 41h | [Apply](https://jobs.ashbyhq.com/Clera/5bc2c464-aa40-438e-a947-594fe1f7de3c/application) |
+| [Staffbase](https://findyourrolefirst.click/companies/staffbase) | Corporate Sales Development Representative | New York, New York, United States | 41h | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8999315002) |
+| [BambooHR](https://findyourrolefirst.click/companies/bamboohr) | Sales Development Representative | Utah / Hybrid | 44h | [Apply](https://job-boards.greenhouse.io/bamboohr17/jobs/6293772004) |
+| SpryPoint | Sales Development Representative | Atlanta, GA | 2d | [Apply](https://jobs.lever.co/sprypointservices/b29a90f2-437a-4c53-a40e-d42abd552daf/apply) |
 | [Archera](https://findyourrolefirst.click/companies/archera) | Sales Development Representative | United States | 2d | [Apply](https://job-boards.greenhouse.io/archera/jobs/5519086008) |
 | [Clark](https://findyourrolefirst.click/companies/clark) | Sales Development Representative | New York City | 2d | [Apply](https://jobs.ashbyhq.com/Clark/c5a710e8-d0cb-4667-aced-175e93ddafc7/application) |
 | [nitra](https://findyourrolefirst.click/companies/nitra) | Sales Development Representative | Los Angeles, California | 2d | [Apply](https://jobs.lever.co/nitra/f65c3b86-1433-452f-a4c9-d6f04c03a5f7/apply) |
@@ -65,7 +66,6 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online Reservations & Guest Support Specialist – Entry Level | Seattle, Washington | 2d | [Apply](https://jobs.lever.co/destinationknot/4a3e14a9-2e1a-4940-8a25-a2a1f47627f8/apply) |
 | [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level Hospitality Support Coordinator | Houston, Texas | 2d | [Apply](https://jobs.lever.co/destinationknot/47daed61-b9e7-43dd-a821-b6b5981aa026/apply) |
 | [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate | College Park, MD, 20740 | 2d | [Apply](https://www.bozzuto.com/careers/job-search/5513672008/?gh_jid=5513672008) |
-| [Usaajobswd](https://findyourrolefirst.click/companies/usaajobswd) | Insurance Sales & Service Rep / Licensed & Entry-Level Opportunities / Up to $2,000 Signing Bonus | Colorado Springs Campus | 3d | [Apply](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/Colorado-Springs-Campus/Job-Posting-Title-Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123330-1) |
 | [ZoomInfo Technologies LLC](https://findyourrolefirst.click/companies/zoominfo-technologies-llc) | Sales Development Representative I 🛂 | Bethesda, Maryland, United States; Vancouver, Washington, Un | 3d | [Apply](https://www.zoominfo.com/careers?gh_jid=8995585002) |
 | [Marketech International Corporation USA](https://findyourrolefirst.click/companies/marketech-international-corporation-usa) | Entry-Level Recruiter | Phoenix, AZ | 3d | [Apply](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) |
 | Vanteo | Sales Development Representative | Office   South Carolina \(\+39 more\) | 4d | [Apply](https://vanteo.wd108.myworkdayjobs.com/external_careers/job/Office---South-Carolina/Sales-Development-Representative_JR100185) |
@@ -84,9 +84,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 15h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 31h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
-| [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | 37h | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
+| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 23h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
+| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 39h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
+| [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | 45h | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
 | [Greatamerica](https://findyourrolefirst.click/companies/greatamerica) | Software Engineer I | Cedar Rapids, IA | 2d | [Apply](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 | [Twitch](https://findyourrolefirst.click/companies/twitch) | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | 6d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
 | [SteerBridge](https://findyourrolefirst.click/companies/steerbridge) | Junior Software Engineer | Vienna, VA | 6d | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
