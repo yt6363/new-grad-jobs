@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 34 open roles · 3 posted in the last 48 hours
+### 34 open roles · 2 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 26, 2026, 00:01 UTC
+Last update: December 26, 2026, 05:56 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -34,7 +34,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Matthey](https://findyourrolefirst.click/companies/matthey) | Quality Analyst - Entry Level | West Chester, PA – US | 13h | [Apply](https://matthey.wd3.myworkdayjobs.com/ext_career_site/job/West-Chester-PA--US/Quality-Analyst---Entry-Level_R-015876) |
+| [Matthey](https://findyourrolefirst.click/companies/matthey) | Quality Analyst - Entry Level | West Chester, PA – US | 19h | [Apply](https://matthey.wd3.myworkdayjobs.com/ext_career_site/job/West-Chester-PA--US/Quality-Analyst---Entry-Level_R-015876) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 2d | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
 | [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 2d | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
 | [Databricks](https://findyourrolefirst.click/companies/databricks) | AI FDE \(Forward Deployed Engineer\), Master’s/PhD New Grad \(2027\) 🛂 | New York City, New York; San Francisco, California | 2d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
@@ -50,7 +50,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 46h | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
+| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
 | Swoogo | Sales Development Representative Manager | Remote - United States | 2d | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
 | Cie | Sales Development Representative | Irvine, California, United States | 2d | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
 | [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 2d | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
@@ -76,7 +76,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 33h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
+| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 39h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
 | [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 2d | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | 2d | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
 | [Greatamerica](https://findyourrolefirst.click/companies/greatamerica) | Software Engineer I | Cedar Rapids, IA | 3d | [Apply](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
