@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 34 open roles · 2 posted in the last 48 hours
+### 33 open roles · 1 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 26, 2026, 05:56 UTC
+Last update: December 26, 2026, 13:09 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -16,7 +16,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 ## Jump to
 
 - [Product management](#product-management) (4)
-- [Data, analytics and AI](#data-analytics-and-ai) (5)
+- [Data, analytics and AI](#data-analytics-and-ai) (4)
 - [Design](#design) (0)
 - [Business, marketing and operations](#business-marketing-and-operations) (21)
 - [Software engineering](#software-engineering) (4)
@@ -25,16 +25,15 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 2d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 3d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
 | [Citi](https://findyourrolefirst.click/companies/citi) | Early Career Program Manager - Assistant Vice President | Chennai, TN, IN | 4d | [Apply](https://citi.eightfold.ai/careers/job/859039742740) |
 | Roark Capital | Associate Product Manager | Atlanta, GA | 4d | [Apply](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) |
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 4d | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 5d | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
 
 ## Data, analytics and AI
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Matthey](https://findyourrolefirst.click/companies/matthey) | Quality Analyst - Entry Level | West Chester, PA – US | 19h | [Apply](https://matthey.wd3.myworkdayjobs.com/ext_career_site/job/West-Chester-PA--US/Quality-Analyst---Entry-Level_R-015876) |
 | [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 2d | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
 | [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 2d | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
 | [Databricks](https://findyourrolefirst.click/companies/databricks) | AI FDE \(Forward Deployed Engineer\), Master’s/PhD New Grad \(2027\) 🛂 | New York City, New York; San Francisco, California | 2d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
@@ -76,7 +75,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 39h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
+| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 47h | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
 | [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 2d | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | 2d | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
 | [Greatamerica](https://findyourrolefirst.click/companies/greatamerica) | Software Engineer I | Cedar Rapids, IA | 3d | [Apply](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
