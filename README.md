@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 31 open roles · 0 posted in the last 48 hours
+### 32 open roles · 0 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 28, 2026, 01:08 UTC
+Last update: December 28, 2026, 08:10 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -18,14 +18,14 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 - [Product management](#product-management) (4)
 - [Data, analytics and AI](#data-analytics-and-ai) (5)
 - [Design](#design) (0)
-- [Business, marketing and operations](#business-marketing-and-operations) (18)
+- [Business, marketing and operations](#business-marketing-and-operations) (19)
 - [Software engineering](#software-engineering) (4)
 
 ## Product management
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 4d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 5d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
 | [Citi](https://findyourrolefirst.click/companies/citi) | Early Career Program Manager - Assistant Vice President | Chennai, TN, IN | 6d | [Apply](https://citi.eightfold.ai/careers/job/859039742740) |
 | Roark Capital | Associate Product Manager | Atlanta, GA | 6d | [Apply](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) |
 | [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Transportation and Logistics, Trip Intelligence 🛂 | Mountain View, CA, USA \(\+1 more\) | 6d | [Apply](https://www.google.com/about/careers/applications/jobs/results/117155477892014790) |
@@ -50,7 +50,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
+| [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 4d | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
 | Swoogo | Sales Development Representative Manager | Remote - United States | 4d | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
 | Cie | Sales Development Representative | Irvine, California, United States | 4d | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
 | [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 4d | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
@@ -66,6 +66,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 | [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Online Reservations & Guest Support Specialist – Entry Level | Seattle, Washington | 5d | [Apply](https://jobs.lever.co/destinationknot/4a3e14a9-2e1a-4940-8a25-a2a1f47627f8/apply) |
 | [Destination Careers](https://findyourrolefirst.click/companies/destination-careers) | Entry-Level Hospitality Support Coordinator | Houston, Texas | 5d | [Apply](https://jobs.lever.co/destinationknot/47daed61-b9e7-43dd-a821-b6b5981aa026/apply) |
 | [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate | College Park, MD, 20740 | 5d | [Apply](https://www.bozzuto.com/careers/job-search/5513672008/?gh_jid=5513672008) |
+| [Evercommerce](https://findyourrolefirst.click/companies/evercommerce) | EverPro - Sales Development Representative \(5 days in office, Denver\) | Denver, Colorado | 6d | [Apply](https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Denver-Colorado/EverPro---Sales-Development-Representative--5-days-in-office--Denver-_R-106815) |
 | [ZoomInfo Technologies LLC](https://findyourrolefirst.click/companies/zoominfo-technologies-llc) | Sales Development Representative I 🛂 | Bethesda, Maryland, United States; Vancouver, Washington, Un | 6d | [Apply](https://www.zoominfo.com/careers?gh_jid=8995585002) |
 | [Marketech International Corporation USA](https://findyourrolefirst.click/companies/marketech-international-corporation-usa) | Entry-Level Recruiter | Phoenix, AZ | 6d | [Apply](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) |
 
