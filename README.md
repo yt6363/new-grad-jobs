@@ -4,7 +4,7 @@
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 29, 2026, 02:25 UTC
+Last update: December 29, 2026, 11:02 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -25,7 +25,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 5d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 6d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
 
 ## Data, analytics and AI
 
@@ -46,15 +46,15 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Avetta, LLC](https://findyourrolefirst.click/companies/avetta-llc) | Sales Development Representative | Lehi, Utah, United States | 2h | [Apply](https://www.avetta.com/careers/job?gh_jid=8244221003) |
-| [ZipRecruiter](https://findyourrolefirst.click/companies/ziprecruiter) | Enterprise Sales Development Representative | Phoenix, AZ | 3h | [Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8518092) |
-| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate - Miami | MIAMI, FL, 33127 | 5h | [Apply](https://www.bozzuto.com/careers/job-search/5519289008/?gh_jid=5519289008) |
-| [Netradyne](https://findyourrolefirst.click/companies/netradyne) | Strategic Enterprise Sales Development Representative | San Diego, California, United States | 5h | [Apply](https://www.netradyne.com/company/careers?gh_jid=4767272005) |
-| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Part Time Sales & Marketing Associate | Chevy Chase, MD, 20815 | 6h | [Apply](https://www.bozzuto.com/careers/job-search/5517183008/?gh_jid=5517183008) |
-| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Strategic Sales Development Representative - US | United States | 7h | [Apply](https://jobs.ashbyhq.com/aiprise/41e60a93-82a1-426c-97dd-03fdfa7c111d/application) |
-| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Sales Development Representative \(SDR\) - US | United States | 8h | [Apply](https://jobs.ashbyhq.com/aiprise/91d15a7a-b312-4b4f-a9b0-ebb417e40974/application) |
-| [Eight Sleep](https://findyourrolefirst.click/companies/eight-sleep) | Business Operations Associate \(NY or SF\) | New York City | 9h | [Apply](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c/application) |
-| [Coram AI](https://findyourrolefirst.click/companies/coram-ai) | Sales Developement Representative \(Entry-Level Tech Sales\) | Scottsdale | 9h | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde/application) |
+| [Avetta, LLC](https://findyourrolefirst.click/companies/avetta-llc) | Sales Development Representative | Lehi, Utah, United States | 11h | [Apply](https://www.avetta.com/careers/job?gh_jid=8244221003) |
+| [ZipRecruiter](https://findyourrolefirst.click/companies/ziprecruiter) | Enterprise Sales Development Representative | Phoenix, AZ | 11h | [Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8518092) |
+| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate - Miami | MIAMI, FL, 33127 | 13h | [Apply](https://www.bozzuto.com/careers/job-search/5519289008/?gh_jid=5519289008) |
+| [Netradyne](https://findyourrolefirst.click/companies/netradyne) | Strategic Enterprise Sales Development Representative | San Diego, California, United States | 14h | [Apply](https://www.netradyne.com/company/careers?gh_jid=4767272005) |
+| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Part Time Sales & Marketing Associate | Chevy Chase, MD, 20815 | 15h | [Apply](https://www.bozzuto.com/careers/job-search/5517183008/?gh_jid=5517183008) |
+| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Strategic Sales Development Representative - US | United States | 16h | [Apply](https://jobs.ashbyhq.com/aiprise/41e60a93-82a1-426c-97dd-03fdfa7c111d/application) |
+| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Sales Development Representative \(SDR\) - US | United States | 16h | [Apply](https://jobs.ashbyhq.com/aiprise/91d15a7a-b312-4b4f-a9b0-ebb417e40974/application) |
+| [Eight Sleep](https://findyourrolefirst.click/companies/eight-sleep) | Business Operations Associate \(NY or SF\) | New York City | 17h | [Apply](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c/application) |
+| [Coram AI](https://findyourrolefirst.click/companies/coram-ai) | Sales Developement Representative \(Entry-Level Tech Sales\) | Scottsdale | 17h | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde/application) |
 | [Tricon](https://findyourrolefirst.click/companies/tricon) | Sales Development Representative | Tustin, CA | 2d | [Apply](https://tricon.wd3.myworkdayjobs.com/tricon/job/Tustin-CA/Sales-Development-Representative_JR104047) |
 | [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
 | Swoogo | Sales Development Representative Manager | Remote - United States | 5d | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
