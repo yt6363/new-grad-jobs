@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 37 open roles · 15 posted in the last 48 hours
+### 34 open roles · 19 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: December 29, 2026, 18:51 UTC
+Last update: December 30, 2026, 00:41 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -15,73 +15,70 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 ## Jump to
 
-- [Product management](#product-management) (2)
-- [Data, analytics and AI](#data-analytics-and-ai) (4)
+- [Product management](#product-management) (3)
+- [Data, analytics and AI](#data-analytics-and-ai) (3)
 - [Design](#design) (1)
-- [Business, marketing and operations](#business-marketing-and-operations) (25)
-- [Software engineering](#software-engineering) (5)
+- [Business, marketing and operations](#business-marketing-and-operations) (23)
+- [Software engineering](#software-engineering) (4)
 
 ## Product management
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 4h | [Apply](https://jobs.ashbyhq.com/spoton/7ad2e171-f8eb-4346-aad0-9e4434baa863/application) |
+| [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Infrastructure, Google Cloud 🛂 | Sunnyvale, CA, USA | 4h | [Apply](https://www.google.com/about/careers/applications/jobs/results/135886569004245702) |
+| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 10h | [Apply](https://jobs.ashbyhq.com/spoton/7ad2e171-f8eb-4346-aad0-9e4434baa863/application) |
 | [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, YouTube Live Interactivity 🛂 | San Bruno, CA, USA | 6d | [Apply](https://www.google.com/about/careers/applications/jobs/results/100654350979736262) |
 
 ## Data, analytics and AI
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 5d | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
-| [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 5d | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
+| [Amazon](https://findyourrolefirst.click/companies/amazon) | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 \(US\) 🛂 | Seattle, Washington, USA | 6d | [Apply](https://account.amazon.jobs/jobs/10637561/apply) |
+| [C5MI Insight](https://findyourrolefirst.click/companies/c5mi-insight) | Data Analyst I | Huntsville, AL | 6d | [Apply](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) |
 | [Databricks](https://findyourrolefirst.click/companies/databricks) | AI FDE \(Forward Deployed Engineer\), Master’s/PhD New Grad \(2027\) 🛂 | New York City, New York; San Francisco, California | 6d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
-| [National Interstate](https://findyourrolefirst.click/companies/national-interstate) | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH \(USA\) | 6d | [Apply](https://gaig.wd1.myworkdayjobs.com/national_interstate_external/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019) |
 
 ## Design
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Salesforce](https://findyourrolefirst.click/companies/salesforce) | Associate Product Designer, Slack \(Early Career\) 🛂 | California   San Francisco \(\+1 more\) | 18h | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696) |
+| [Salesforce](https://findyourrolefirst.click/companies/salesforce) | Associate Product Designer, Slack \(Early Career\) 🛂 | California   San Francisco \(\+1 more\) | 0h | [Apply](https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696-3) |
 
 ## Business, marketing and operations
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Illumia, LLC](https://findyourrolefirst.click/companies/illumia-llc) | Sales Development Representative | Alpharetta, Georgia, United States, Scottsdale, Arizona, Uni | 1h | [Apply](https://job-boards.greenhouse.io/illumiallc/jobs/4568675009) |
-| [ShipMonk](https://findyourrolefirst.click/companies/shipmonk) | Sales Development Representative | Fort Lauderdale, Florida, United States | 1h | [Apply](https://job-boards.eu.greenhouse.io/shipmonk/jobs/5085017101) |
-| [Mskcc Primary](https://findyourrolefirst.click/companies/mskcc-primary) | Associate Recruiter / TA Advisor, Entry Level \(Contract-to-Hire\) | New York, NY | 18h | [Apply](https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Early-Career-Recruiter--Contract-to-Hire-_105299) |
-| [Avetta, LLC](https://findyourrolefirst.click/companies/avetta-llc) | Sales Development Representative | Lehi, Utah, United States | 18h | [Apply](https://www.avetta.com/careers/job?gh_jid=8244221003) |
-| [ZipRecruiter](https://findyourrolefirst.click/companies/ziprecruiter) | Enterprise Sales Development Representative | Phoenix, AZ | 19h | [Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8518092) |
-| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate - Miami | MIAMI, FL, 33127 | 21h | [Apply](https://www.bozzuto.com/careers/job-search/5519289008/?gh_jid=5519289008) |
-| [Netradyne](https://findyourrolefirst.click/companies/netradyne) | Strategic Enterprise Sales Development Representative | San Diego, California, United States | 22h | [Apply](https://www.netradyne.com/company/careers?gh_jid=4767272005) |
-| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Part Time Sales & Marketing Associate | Chevy Chase, MD, 20815 | 23h | [Apply](https://www.bozzuto.com/careers/job-search/5517183008/?gh_jid=5517183008) |
-| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Strategic Sales Development Representative - US | United States | 24h | [Apply](https://jobs.ashbyhq.com/aiprise/41e60a93-82a1-426c-97dd-03fdfa7c111d/application) |
-| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Sales Development Representative \(SDR\) - US | United States | 24h | [Apply](https://jobs.ashbyhq.com/aiprise/91d15a7a-b312-4b4f-a9b0-ebb417e40974/application) |
-| [Eight Sleep](https://findyourrolefirst.click/companies/eight-sleep) | Business Operations Associate \(NY or SF\) | New York City | 25h | [Apply](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c/application) |
-| [Coram AI](https://findyourrolefirst.click/companies/coram-ai) | Sales Developement Representative \(Entry-Level Tech Sales\) | Scottsdale | 25h | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde/application) |
-| [Tricon](https://findyourrolefirst.click/companies/tricon) | Sales Development Representative | Tustin, CA | 2d | [Apply](https://tricon.wd3.myworkdayjobs.com/tricon/job/Tustin-CA/Sales-Development-Representative_JR104047) |
+| [Cardless](https://findyourrolefirst.click/companies/cardless) | Business Operations Associate, Office of the CEO | San Francisco | 4h | [Apply](https://jobs.ashbyhq.com/cardless/37244b00-9779-4636-971a-8a2236dbc267/application) |
+| [Artemis](https://findyourrolefirst.click/companies/artemis) | Sales Development Representative | San Francisco | 5h | [Apply](https://jobs.ashbyhq.com/artemis/09a8f257-a8d7-44e5-8c69-67edf25554ae/application) |
+| [Bugcrowd](https://findyourrolefirst.click/companies/bugcrowd) | Sales Development Representative 2 | New Hampshire Office | 5h | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8486307?gh_jid=8486307) |
+| [Illumia, LLC](https://findyourrolefirst.click/companies/illumia-llc) | Sales Development Representative | Alpharetta, Georgia, United States, Scottsdale, Arizona, Uni | 7h | [Apply](https://job-boards.greenhouse.io/illumiallc/jobs/4568675009) |
+| [ShipMonk](https://findyourrolefirst.click/companies/shipmonk) | Sales Development Representative | Fort Lauderdale, Florida, United States | 7h | [Apply](https://job-boards.eu.greenhouse.io/shipmonk/jobs/5085017101) |
+| [Mskcc Primary](https://findyourrolefirst.click/companies/mskcc-primary) | Associate Recruiter / TA Advisor, Entry Level \(Contract-to-Hire\) | New York, NY | 24h | [Apply](https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Early-Career-Recruiter--Contract-to-Hire-_105299) |
+| [Avetta, LLC](https://findyourrolefirst.click/companies/avetta-llc) | Sales Development Representative | Lehi, Utah, United States | 24h | [Apply](https://www.avetta.com/careers/job?gh_jid=8244221003) |
+| [ZipRecruiter](https://findyourrolefirst.click/companies/ziprecruiter) | Enterprise Sales Development Representative | Phoenix, AZ | 25h | [Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8518092) |
+| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Roving Sales & Marketing Associate - Miami | MIAMI, FL, 33127 | 27h | [Apply](https://www.bozzuto.com/careers/job-search/5519289008/?gh_jid=5519289008) |
+| [Netradyne](https://findyourrolefirst.click/companies/netradyne) | Strategic Enterprise Sales Development Representative | San Diego, California, United States | 28h | [Apply](https://www.netradyne.com/company/careers?gh_jid=4767272005) |
+| [Bozzuto](https://findyourrolefirst.click/companies/bozzuto) | Part Time Sales & Marketing Associate | Chevy Chase, MD, 20815 | 29h | [Apply](https://www.bozzuto.com/careers/job-search/5517183008/?gh_jid=5517183008) |
+| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Strategic Sales Development Representative - US | United States | 30h | [Apply](https://jobs.ashbyhq.com/aiprise/41e60a93-82a1-426c-97dd-03fdfa7c111d/application) |
+| [AiPrise](https://findyourrolefirst.click/companies/aiprise) | Sales Development Representative \(SDR\) - US | United States | 30h | [Apply](https://jobs.ashbyhq.com/aiprise/91d15a7a-b312-4b4f-a9b0-ebb417e40974/application) |
+| [Eight Sleep](https://findyourrolefirst.click/companies/eight-sleep) | Business Operations Associate \(NY or SF\) | New York City | 31h | [Apply](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c/application) |
+| [Coram AI](https://findyourrolefirst.click/companies/coram-ai) | Sales Developement Representative \(Entry-Level Tech Sales\) | Scottsdale | 31h | [Apply](https://jobs.ashbyhq.com/coram-ai/d9afa4c3-51ef-4cf8-bb78-62105946fcde/application) |
+| [Tricon](https://findyourrolefirst.click/companies/tricon) | Sales Development Representative | Tustin, CA | 3d | [Apply](https://tricon.wd3.myworkdayjobs.com/tricon/job/Tustin-CA/Sales-Development-Representative_JR104047) |
 | [VESSL AI](https://findyourrolefirst.click/companies/vessl-ai) | Sales Development Representative \(SDR\) | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/vessl-ai/70bb1a9b-2a95-4863-939e-4975170ed834/application) |
-| Swoogo | Sales Development Representative Manager | Remote - United States | 5d | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
-| Cie | Sales Development Representative | Irvine, California, United States | 5d | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
-| [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 5d | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 5d | [Apply](https://jobs.ashbyhq.com/Clera/5bc2c464-aa40-438e-a947-594fe1f7de3c/application) |
-| [Staffbase](https://findyourrolefirst.click/companies/staffbase) | Corporate Sales Development Representative | New York, New York, United States | 5d | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8999315002) |
+| Swoogo | Sales Development Representative Manager | Remote - United States | 6d | [Apply](https://swoogo.events/careers/job-listing/4766969005/?gh_jid=4766969005) |
+| Cie | Sales Development Representative | Irvine, California, United States | 6d | [Apply](https://job-boards.greenhouse.io/cie/jobs/4738523006) |
+| [Slide](https://findyourrolefirst.click/companies/slide) | Sales Development Representative | Hybrid - Orange, CA | 6d | [Apply](https://jobs.ashbyhq.com/Slide/535a7d1b-db51-4fd8-a2dc-7afb290e3906/application) |
+| [Staffbase](https://findyourrolefirst.click/companies/staffbase) | Corporate Sales Development Representative | New York, New York, United States | 6d | [Apply](https://job-boards.greenhouse.io/staffbase/jobs/8999315002) |
 | [BambooHR](https://findyourrolefirst.click/companies/bamboohr) | Sales Development Representative | Utah / Hybrid | 6d | [Apply](https://job-boards.greenhouse.io/bamboohr17/jobs/6293772004) |
 | SpryPoint | Sales Development Representative | Atlanta, GA | 6d | [Apply](https://jobs.lever.co/sprypointservices/b29a90f2-437a-4c53-a40e-d42abd552daf/apply) |
-| [Archera](https://findyourrolefirst.click/companies/archera) | Sales Development Representative | United States | 6d | [Apply](https://job-boards.greenhouse.io/archera/jobs/5519086008) |
-| [Clark](https://findyourrolefirst.click/companies/clark) | Sales Development Representative | New York City | 6d | [Apply](https://jobs.ashbyhq.com/Clark/c5a710e8-d0cb-4667-aced-175e93ddafc7/application) |
-| [nitra](https://findyourrolefirst.click/companies/nitra) | Sales Development Representative | Los Angeles, California | 6d | [Apply](https://jobs.lever.co/nitra/f65c3b86-1433-452f-a4c9-d6f04c03a5f7/apply) |
-| [Ping Identity](https://findyourrolefirst.click/companies/ping-identity) | Associate Sales Development Representative | USA - Austin, TX - Hybrid | 7d | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8996080002) |
 
 ## Software engineering
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Nordstrom Rack](https://findyourrolefirst.click/companies/nordstrom-rack) | Cloud System Engineer – EHRA – Early Career | Wake County, NC | 18h | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Cloud-System-Engineer---EHRA---Early-Career_JR-131116) |
+| [Nordstrom Rack](https://findyourrolefirst.click/companies/nordstrom-rack) | Cloud System Engineer – EHRA – Early Career | Wake County, NC | 24h | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Cloud-System-Engineer---EHRA---Early-Career_JR-131116) |
 | [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Partner Portal & Admin | New York-Office\(27th St\) | 5d | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 5d | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
+| [Axon](https://findyourrolefirst.click/companies/axon) | Full Stack Software Engineer I, Marketplace | New York-Office\(27th St\) | 6d | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | [Datalab USA](https://findyourrolefirst.click/companies/datalab-usa) | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD | 6d | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
-| [Greatamerica](https://findyourrolefirst.click/companies/greatamerica) | Software Engineer I | Cedar Rapids, IA | 6d | [Apply](https://greatamerica.wd12.myworkdayjobs.com/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 
 ---
 
