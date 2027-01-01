@@ -1,10 +1,10 @@
 # New grad and entry-level jobs (US)
 
-### 30 open roles · 8 posted in the last 48 hours
+### 32 open roles · 7 posted in the last 48 hours
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: January 01, 2027, 00:40 UTC
+Last update: January 01, 2027, 08:24 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -18,7 +18,7 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 - [Product management](#product-management) (2)
 - [Data, analytics and AI](#data-analytics-and-ai) (0)
 - [Design](#design) (1)
-- [Business, marketing and operations](#business-marketing-and-operations) (24)
+- [Business, marketing and operations](#business-marketing-and-operations) (26)
 - [Software engineering](#software-engineering) (3)
 
 ## Product management
@@ -44,15 +44,17 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [CoreWeave](https://findyourrolefirst.click/companies/coreweave) | Sales Development Representative - SFO | San Francisco, CA | 7h | [Apply](https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 19h | [Apply](https://jobs.ashbyhq.com/Clera/8b24b7c4-af5a-49df-85bd-e9c51a4ab6b7/application) |
-| [Boulevard](https://findyourrolefirst.click/companies/boulevard) | Sales Development Representative | Remote - USA | 28h | [Apply](https://job-boards.greenhouse.io/boulevard/jobs/4739306006) |
-| Anagram | Sales Development Representative | USA | 29h | [Apply](https://jobs.ashbyhq.com/goanagram/41e7ad9b-65f3-445a-bd48-f7ec122925af/application) |
-| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Taylor, Michigan, United States | 30h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/9003898002) |
-| [Mitratech](https://findyourrolefirst.click/companies/mitratech) | Sales Development Representative, Legal Solutions | Remote US | 33h | [Apply](https://job-boards.greenhouse.io/mitratech/jobs/8507119) |
-| [Harper](https://findyourrolefirst.click/companies/harper) | Sales Development Representative Manager | San Francisco | 41h | [Apply](https://jobs.ashbyhq.com/harperinsure/19ae788d-276f-4a91-a48c-cd08c29b7543/application) |
-| [Harper](https://findyourrolefirst.click/companies/harper) | Business Operations Associate | San Francisco | 41h | [Apply](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00/application) |
+| Tenstreet | Sales Development Representative | Tulsa, Oklahoma | 2h | [Apply](https://job-boards.greenhouse.io/tenstreet/jobs/8521479) |
+| [CoreWeave](https://findyourrolefirst.click/companies/coreweave) | Sales Development Representative - SFO | San Francisco, CA | 15h | [Apply](https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 27h | [Apply](https://jobs.ashbyhq.com/Clera/8b24b7c4-af5a-49df-85bd-e9c51a4ab6b7/application) |
+| [Boulevard](https://findyourrolefirst.click/companies/boulevard) | Sales Development Representative | Remote - USA | 36h | [Apply](https://job-boards.greenhouse.io/boulevard/jobs/4739306006) |
+| Anagram | Sales Development Representative | USA | 37h | [Apply](https://jobs.ashbyhq.com/goanagram/41e7ad9b-65f3-445a-bd48-f7ec122925af/application) |
+| [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Taylor, Michigan, United States | 37h | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/9003898002) |
+| [Mitratech](https://findyourrolefirst.click/companies/mitratech) | Sales Development Representative, Legal Solutions | Remote US | 40h | [Apply](https://job-boards.greenhouse.io/mitratech/jobs/8507119) |
+| [Harper](https://findyourrolefirst.click/companies/harper) | Sales Development Representative Manager | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/harperinsure/19ae788d-276f-4a91-a48c-cd08c29b7543/application) |
+| [Harper](https://findyourrolefirst.click/companies/harper) | Business Operations Associate | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00/application) |
 | [Ourhrconnect](https://findyourrolefirst.click/companies/ourhrconnect) | Sales Operations Administrator - Entry Level - Onsite Columbia, South Carolina | Columbia, South Carolina | 2d | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/scblues/job/Columbia-South-Carolina/Sales-Operations-Administrator_R1053691) |
+| [Invesco](https://findyourrolefirst.click/companies/invesco) | Early Career Intern - Corporate Strategy | Atlanta, Georgia | 2d | [Apply](https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Strategy-and-Transformation_R-15374) |
 | [Cardless](https://findyourrolefirst.click/companies/cardless) | Business Operations Associate, Office of the CEO | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/cardless/37244b00-9779-4636-971a-8a2236dbc267/application) |
 | [Artemis](https://findyourrolefirst.click/companies/artemis) | Sales Development Representative | New York City | 2d | [Apply](https://jobs.ashbyhq.com/artemis/5880c416-aaaa-406a-9e89-aada32779b20/application) |
 | [Bugcrowd](https://findyourrolefirst.click/companies/bugcrowd) | Sales Development Representative 2 | New Hampshire Office | 2d | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8486307?gh_jid=8486307) |
