@@ -4,7 +4,7 @@
 
 New grad and entry-level roles in **product, data, design, business and software**, posted in the last 7 days, read straight from more than 15,000 company career sites (Greenhouse, Lever, Ashby, Workday and the big tech career sites). **Updated every hour.**
 
-Last update: January 02, 2027, 06:24 UTC
+Last update: January 02, 2027, 14:31 UTC
 
 > [!TIP]
 > **Star this repo** to keep it handy. It rewrites itself every hour, newest roles on top.
@@ -25,9 +25,9 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [EliseAI](https://findyourrolefirst.click/companies/eliseai) | Associate Product Manager / Housing | New York City | 3h | [Apply](https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c/application) |
+| [EliseAI](https://findyourrolefirst.click/companies/eliseai) | Associate Product Manager / Housing | New York City | 11h | [Apply](https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c/application) |
 | [Google](https://findyourrolefirst.click/companies/google) | Product Manager I, Infrastructure, Google Cloud 🛂 | Sunnyvale, CA, USA | 3d | [Apply](https://www.google.com/about/careers/applications/jobs/results/135886569004245702) |
-| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 3d | [Apply](https://jobs.ashbyhq.com/spoton/7ad2e171-f8eb-4346-aad0-9e4434baa863/application) |
+| [SpotOn](https://findyourrolefirst.click/companies/spoton) | Associate Product Manager-Menus | Chicago, IL | 4d | [Apply](https://jobs.ashbyhq.com/spoton/7ad2e171-f8eb-4346-aad0-9e4434baa863/application) |
 
 ## Data, analytics and AI
 
@@ -45,17 +45,17 @@ Want these the hour they're posted, for your role and city? [Find your role firs
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [EliseAI](https://findyourrolefirst.click/companies/eliseai) | Sales Development Representative / Housing | Boston | 5h | [Apply](https://jobs.ashbyhq.com/EliseAI/d642e7ce-8643-478a-a3a2-4b0be44b9471/application) |
-| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | United States \(Remote\) | 17h | [Apply](https://jobs.ashbyhq.com/Clera/081efd13-fec2-4ac1-b9d7-f5e221edbe00/application) |
-| Tenstreet | Sales Development Representative | Tulsa, Oklahoma | 24h | [Apply](https://job-boards.greenhouse.io/tenstreet/jobs/8521479) |
-| [CoreWeave](https://findyourrolefirst.click/companies/coreweave) | Sales Development Representative - SFO | San Francisco, CA | 37h | [Apply](https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006) |
+| [EliseAI](https://findyourrolefirst.click/companies/eliseai) | Sales Development Representative / Housing | Boston | 13h | [Apply](https://jobs.ashbyhq.com/EliseAI/d642e7ce-8643-478a-a3a2-4b0be44b9471/application) |
+| [Clera](https://findyourrolefirst.click/companies/clera) | Founding Sales Development Representative | United States \(Remote\) | 25h | [Apply](https://jobs.ashbyhq.com/Clera/081efd13-fec2-4ac1-b9d7-f5e221edbe00/application) |
+| Tenstreet | Sales Development Representative | Tulsa, Oklahoma | 32h | [Apply](https://job-boards.greenhouse.io/tenstreet/jobs/8521479) |
+| [CoreWeave](https://findyourrolefirst.click/companies/coreweave) | Sales Development Representative - SFO | San Francisco, CA | 45h | [Apply](https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006) |
 | [Clera](https://findyourrolefirst.click/companies/clera) | Sales Development Representative | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/Clera/8b24b7c4-af5a-49df-85bd-e9c51a4ab6b7/application) |
 | [Boulevard](https://findyourrolefirst.click/companies/boulevard) | Sales Development Representative | Remote - USA | 2d | [Apply](https://job-boards.greenhouse.io/boulevard/jobs/4739306006) |
 | Anagram | Sales Development Representative | USA | 2d | [Apply](https://jobs.ashbyhq.com/goanagram/41e7ad9b-65f3-445a-bd48-f7ec122925af/application) |
 | [Centria Autism](https://findyourrolefirst.click/companies/centria-autism) | Entry Level Operations Role | Taylor, Michigan, United States | 2d | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/9003898002) |
 | [Mitratech](https://findyourrolefirst.click/companies/mitratech) | Sales Development Representative, Legal Solutions | Remote US | 2d | [Apply](https://job-boards.greenhouse.io/mitratech/jobs/8507119) |
-| [Harper](https://findyourrolefirst.click/companies/harper) | Sales Development Representative Manager | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/harperinsure/19ae788d-276f-4a91-a48c-cd08c29b7543/application) |
-| [Harper](https://findyourrolefirst.click/companies/harper) | Business Operations Associate | San Francisco | 2d | [Apply](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00/application) |
+| [Harper](https://findyourrolefirst.click/companies/harper) | Sales Development Representative Manager | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/harperinsure/19ae788d-276f-4a91-a48c-cd08c29b7543/application) |
+| [Harper](https://findyourrolefirst.click/companies/harper) | Business Operations Associate | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00/application) |
 | [Ourhrconnect](https://findyourrolefirst.click/companies/ourhrconnect) | Sales Operations Administrator - Entry Level - Onsite Columbia, South Carolina | Columbia, South Carolina | 3d | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/scblues/job/Columbia-South-Carolina/Sales-Operations-Administrator_R1053691) |
 | [Invesco](https://findyourrolefirst.click/companies/invesco) | Early Career Intern - Corporate Strategy | Atlanta, Georgia | 3d | [Apply](https://invesco.wd1.myworkdayjobs.com/ivzearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Strategy-and-Transformation_R-15374) |
 | [Cardless](https://findyourrolefirst.click/companies/cardless) | Business Operations Associate, Office of the CEO | San Francisco | 3d | [Apply](https://jobs.ashbyhq.com/cardless/37244b00-9779-4636-971a-8a2236dbc267/application) |
